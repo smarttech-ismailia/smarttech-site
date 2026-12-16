@@ -44,7 +44,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 .float{position:fixed;bottom:16px;inset-inline-start:16px;z-index:9;display:flex;flex-direction:column;gap:10px}
 .float a{padding:10px 18px;border-radius:999px;font-weight:700;font-size:15px;color:#2a0a11;box-shadow:0 4px 14px rgba(0,0,0,.4)}
 .float .w{background:#25d366}.float .c{background:var(--rose);}
-@media(max-width:600px){header .wrap{height:56px;gap:8px}.brand{font-size:14px;white-space:nowrap}.brand img{height:32px}nav{display:flex;gap:11px;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a{margin:0;font-size:13px}nav a:first-child{display:none}}
+@media(max-width:600px){body{overflow-x:hidden}header .wrap{height:auto;min-height:54px;gap:6px;padding:4px 0}.brand{font-size:13.5px}.brand img{height:30px}nav{display:flex;gap:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none;margin-inline-start:auto}nav::-webkit-scrollbar{display:none}nav a{margin:0;font-size:13.5px;padding:12px 7px;color:var(--rose2)}nav a:first-child{display:none}.hero{padding:28px 0 32px}.hero img.logo{max-width:140px;width:36%;margin-bottom:10px}.hero h1{font-size:clamp(21px,6.6vw,28px);line-height:1.45}.hero p{font-size:15.5px;margin:10px auto 20px}.btns{gap:10px}.btn{padding:12px 18px;font-size:15px}section{padding:38px 0;scroll-margin-top:60px}h2{font-size:24px}.float{bottom:10px;inset-inline-start:10px;gap:8px}.float a{padding:8px 14px;font-size:13px}footer{font-size:13px;padding:18px 0 84px}}}
 /* ===== صفحة المنتجات ===== */
 .ppage{padding:34px 0 6px;background:radial-gradient(ellipse at top,#5a1626 0,var(--bg) 70%)}
 .ppage h1{font-size:clamp(24px,4.5vw,34px);color:var(--rose2);text-align:center}
@@ -69,15 +69,22 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 .pend{padding:22px 0 34px}
 .pfoot{color:var(--mut);font-size:14px;text-align:center;margin-bottom:14px}
 @media(max-width:600px){
+ .ppage{padding:20px 0 2px}
+ .ppage h1{font-size:26px}
+ .ppage .psub{font-size:13.5px;padding:0 4px}
+ .pnav{padding:12px 0 4px;gap:8px}
+ .pnav .chip{font-size:12.5px;padding:8px 12px}
+ .psec{padding:18px 0 4px;scroll-margin-top:60px}
+ .pcat h2{font-size:17px}
+ .pcat .cnt{font-size:12px}
  .pgrid{grid-template-columns:repeat(2,1fr);gap:9px}
- .pcard{padding:8px}
- .pcard h3{font-size:12.5px;min-height:3.3em}
- .pmodel{font-size:9.5px;min-height:3.4em}
- .pprice{font-size:16px}
- .pcat h2{font-size:18px}
- .pnav{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}
- .pnav .chip{white-space:nowrap}
+ .pcard{padding:8px;border-radius:12px}
+ .pcard h3{font-size:12.5px;min-height:3.2em;margin:7px 0 2px}
+ .pmodel{font-size:9.5px;min-height:3.3em}
+ .pprice{font-size:16px;padding-top:6px}
+ .pend{padding:18px 0 92px}
 }
+
 @media print{
  .float{display:none!important}
  header{position:static}
@@ -102,13 +109,13 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <div class="pgrid"><article class="pcard"><div class="pimg"><img src="img2/0bd72ee61b.jpg" loading="lazy" alt="كاميرا Hikvision 2 ميجا خارجية IP"></div>
 <h3>كاميرا Hikvision 2 ميجا خارجية IP</h3><p class="pmodel" dir="ltr">Cam 2mp hikvision outdoor ip ds-2cd1021g0-i</p><div class="pprice">1,565 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7d1af4650c.jpg" loading="lazy" alt="كاميرا Hikvision 4 ميجا داخلية IP"></div>
-<h3>كاميرا Hikvision 4 ميجا داخلية IP</h3><p class="pmodel" dir="ltr">Cam 4mp ip hikvision ds-2cd1143g2-liu 2.8 indoor</p><div class="pprice">3,580 <small>ج.م</small></div></article>
+<h3>كاميرا Hikvision 4 ميجا داخلية IP</h3><p class="pmodel" dir="ltr">Cam 4mp ip hikvision ds-2cd1143g2-liu 2.8 indoor</p><div class="pprice">3,575 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/0cc00bae15.jpg" loading="lazy" alt="كاميرا Hikvision 4 ميجا خارجية بمايك IP"></div>
-<h3>كاميرا Hikvision 4 ميجا خارجية بمايك IP</h3><p class="pmodel" dir="ltr">Cam 4mp ip hikvision outdoor ds-2cd1043g2-liu color & mic</p><div class="pprice">3,305 <small>ج.م</small></div></article>
+<h3>كاميرا Hikvision 4 ميجا خارجية بمايك IP</h3><p class="pmodel" dir="ltr">Cam 4mp ip hikvision outdoor ds-2cd1043g2-liu color & mic</p><div class="pprice">3,300 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f31a98a1e3.jpg" loading="lazy" alt="كاميرا Ezviz 3 ميجا"></div>
 <h3>كاميرا Ezviz 3 ميجا</h3><p class="pmodel" dir="ltr">Cam ezviz h6c pro 2k 3mp</p><div class="pprice">1,420 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/70bfbada14.jpg" loading="lazy" alt="كاميرا Hikvision 6 ميجا"></div>
-<h3>كاميرا Hikvision 6 ميجا</h3><p class="pmodel" dir="ltr">Cam hikvision 1063g2 liu 6mp</p><div class="pprice">3,965 <small>ج.م</small></div></article>
+<h3>كاميرا Hikvision 6 ميجا</h3><p class="pmodel" dir="ltr">Cam hikvision 1063g2 liu 6mp</p><div class="pprice">3,960 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/6d4eb1e059.jpg" loading="lazy" alt="كاميرا Hikvision 2 ميجا خارجية"></div>
 <h3>كاميرا Hikvision 2 ميجا خارجية</h3><p class="pmodel" dir="ltr">Cam Hikvision 2ce16d0t-EXIPF 2mp 3.6 outdoor</p><div class="pprice">550 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/088700632d.jpg" loading="lazy" alt="كاميرا Hikvision 2 ميجا داخلية"></div>
@@ -132,31 +139,31 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/c5cb033ed4.jpg" loading="lazy" alt="كاميرا Hikvision 5 ميجا خارجية ColorVu"></div>
 <h3>كاميرا Hikvision 5 ميجا خارجية ColorVu</h3><p class="pmodel" dir="ltr">Cam Hikvision 5mp color vu 3.6 outdoor DS-2CE10KF0T-LPFS</p><div class="pprice">2,180 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f9c41711e4.jpg" loading="lazy" alt="كاميرا Hikvision 5 ميجا خارجية بصوت اتجاهين"></div>
-<h3>كاميرا Hikvision 5 ميجا خارجية بصوت اتجاهين</h3><p class="pmodel" dir="ltr">Cam hikvision 5mp lpts color 2ce16k0t 2way talk outdoor</p><div class="pprice">1,875 <small>ج.م</small></div></article>
+<h3>كاميرا Hikvision 5 ميجا خارجية بصوت اتجاهين</h3><p class="pmodel" dir="ltr">Cam hikvision 5mp lpts color 2ce16k0t 2way talk outdoor</p><div class="pprice">1,870 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9774306945.jpg" loading="lazy" alt="كاميرا Hikvision 5 ميجا خارجية بمايك"></div>
 <h3>كاميرا Hikvision 5 ميجا خارجية بمايك</h3><p class="pmodel" dir="ltr">Cam hikvision 5mp outdoor hyper light color mic 3k 2ce16k0t-lpfs high</p><div class="pprice">1,465 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/959720608a.jpg" loading="lazy" alt="كاميرا Hikvision 8 ميجا خارجية"></div>
-<h3>كاميرا Hikvision 8 ميجا خارجية</h3><p class="pmodel" dir="ltr">Cam hikvision outdoor ds-2ce16u0t-itpf ir30m 8mp 3.6</p><div class="pprice">1,930 <small>ج.م</small></div></article>
+<h3>كاميرا Hikvision 8 ميجا خارجية</h3><p class="pmodel" dir="ltr">Cam hikvision outdoor ds-2ce16u0t-itpf ir30m 8mp 3.6</p><div class="pprice">1,925 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9f71305cfa.jpg" loading="lazy" alt="كاميرا Hilook 5 ميجا داخلية"></div>
 <h3>كاميرا Hilook 5 ميجا داخلية</h3><p class="pmodel" dir="ltr">Cam hilook 5mp indoor thc-t150-p 2.8mm</p><div class="pprice">810 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/46c80560d0.jpg" loading="lazy" alt="كاميرا Imou 3 ميجا بطارية ولوح شمسي"></div>
-<h3>كاميرا Imou 3 ميجا بطارية ولوح شمسي</h3><p class="pmodel" dir="ltr">Cam imou 3mp v2 cell 3c + solar panel</p><div class="pprice">3,690 <small>ج.م</small></div></article>
+<h3>كاميرا Imou 3 ميجا بطارية ولوح شمسي</h3><p class="pmodel" dir="ltr">Cam imou 3mp v2 cell 3c + solar panel</p><div class="pprice">3,685 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1b05677f73.jpg" loading="lazy" alt="كاميرا Imou 3 ميجا"></div>
 <h3>كاميرا Imou 3 ميجا</h3><p class="pmodel" dir="ltr">Cam imou a2 3mp color</p><div class="pprice">1,155 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b6cb827f58.jpg" loading="lazy" alt="كاميرا Imou 3 ميجا"></div>
 <h3>كاميرا Imou 3 ميجا</h3><p class="pmodel" dir="ltr">Cam imou bullet 2e 3mp</p><div class="pprice">1,630 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7ded03bdf2.jpg" loading="lazy" alt="كاميرا Imou 5 ميجا"></div>
-<h3>كاميرا Imou 5 ميجا</h3><p class="pmodel" dir="ltr">Cam imou bullet 2e 5mp pro</p><div class="pprice">1,930 <small>ج.م</small></div></article>
+<h3>كاميرا Imou 5 ميجا</h3><p class="pmodel" dir="ltr">Cam imou bullet 2e 5mp pro</p><div class="pprice">1,925 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/8694546ab8.jpg" loading="lazy" alt="كاميرا Imou 6 ميجا بعدستين"></div>
-<h3>كاميرا Imou 6 ميجا بعدستين</h3><p class="pmodel" dir="ltr">Cam imou cruiser dual lens 6mp 3mp+3mp</p><div class="pprice">4,075 <small>ج.م</small></div></article>
+<h3>كاميرا Imou 6 ميجا بعدستين</h3><p class="pmodel" dir="ltr">Cam imou cruiser dual lens 6mp 3mp+3mp</p><div class="pprice">4,070 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ee551ae2dc.jpg" loading="lazy" alt="كاميرا Imou 5 ميجا داخلية خارجية"></div>
-<h3>كاميرا Imou 5 ميجا داخلية خارجية</h3><p class="pmodel" dir="ltr">Cam imou ranger mini 5mp outdoor/indoor</p><div class="pprice">1,930 <small>ج.م</small></div></article>
+<h3>كاميرا Imou 5 ميجا داخلية خارجية</h3><p class="pmodel" dir="ltr">Cam imou ranger mini 5mp outdoor/indoor</p><div class="pprice">1,925 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/939afc022b.jpg" loading="lazy" alt="كاميرا Imou 5 ميجا داخلية بعدستين"></div>
-<h3>كاميرا Imou 5 ميجا داخلية بعدستين</h3><p class="pmodel" dir="ltr">Cam imou ranger2 10m dual lens indoor 5mp+5mp</p><div class="pprice">2,975 <small>ج.م</small></div></article>
+<h3>كاميرا Imou 5 ميجا داخلية بعدستين</h3><p class="pmodel" dir="ltr">Cam imou ranger2 10m dual lens indoor 5mp+5mp</p><div class="pprice">2,970 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9cc3adcd43.jpg" loading="lazy" alt="كاميرا Imou 3 ميجا داخلية بعدستين"></div>
 <h3>كاميرا Imou 3 ميجا داخلية بعدستين</h3><p class="pmodel" dir="ltr">Cam imou ranger2 6m dual lens indoor 3mp+3mp</p><div class="pprice">2,365 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/a8f7adb630.jpg" loading="lazy" alt="كاميرا Hikvision 2 ميجا داخلية IP"></div>
-<h3>كاميرا Hikvision 2 ميجا داخلية IP</h3><p class="pmodel" dir="ltr">Cam ip hikvision 1121g0-i 2mp indoor</p><div class="pprice">1,710 <small>ج.م</small></div></article>
+<h3>كاميرا Hikvision 2 ميجا داخلية IP</h3><p class="pmodel" dir="ltr">Cam ip hikvision 1121g0-i 2mp indoor</p><div class="pprice">1,705 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/a98f535d2f.jpg" loading="lazy" alt="كاميرا 2 ميجا"></div>
 <h3>كاميرا 2 ميجا</h3><p class="pmodel" dir="ltr">Cam linin 2mp hd</p><div class="pprice">380 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c508ff0ae6.jpg" loading="lazy" alt="كاميرا 3 ميجا"></div>
@@ -166,7 +173,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/86821d7fb4.jpg" loading="lazy" alt="كاميرا Tapo 4 ميجا داخلية خارجية"></div>
 <h3>كاميرا Tapo 4 ميجا داخلية خارجية</h3><p class="pmodel" dir="ltr">Cam tapo c120 metal 2k 4mp indoor & outdoor</p><div class="pprice">2,200 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/982435cb1b.jpg" loading="lazy" alt="كاميرا Tapo 3 ميجا"></div>
-<h3>كاميرا Tapo 3 ميجا</h3><p class="pmodel" dir="ltr">Cam tapo c310 color 3mp</p><div class="pprice">1,545 <small>ج.م</small></div></article>
+<h3>كاميرا Tapo 3 ميجا</h3><p class="pmodel" dir="ltr">Cam tapo c310 color 3mp</p><div class="pprice">1,540 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c0e7b98526.jpg" loading="lazy" alt="كاميرا Tenda 3 ميجا ألوان كاملة PTZ"></div>
 <h3>كاميرا Tenda 3 ميجا ألوان كاملة PTZ</h3><p class="pmodel" dir="ltr">cam tenda ch3 ptz 2k 3m smart full color wifi6</p><div class="pprice">2,280 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/01cd8fc71e.jpg" loading="lazy" alt="كاميرا Tenda 4 ميجا ألوان كاملة PTZ"></div>
@@ -174,11 +181,11 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/37da15a6fa.jpg" loading="lazy" alt="كاميرا Tenda 6 ميجا ألوان كاملة PTZ بعدستين"></div>
 <h3>كاميرا Tenda 6 ميجا ألوان كاملة PTZ بعدستين</h3><p class="pmodel" dir="ltr">cam tenda ch9 ptz 2k 6mp 2lens smart full color wifi6</p><div class="pprice">3,680 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9b0bdcd478.jpg" loading="lazy" alt="كاميرا Tenda 3 ميجا"></div>
-<h3>كاميرا Tenda 3 ميجا</h3><p class="pmodel" dir="ltr">Cam tenda cp3 3mp</p><div class="pprice">940 <small>ج.م</small></div></article>
+<h3>كاميرا Tenda 3 ميجا</h3><p class="pmodel" dir="ltr">Cam tenda cp3 3mp</p><div class="pprice">935 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/636da20899.jpg" loading="lazy" alt="كاميرا Tenda"></div>
 <h3>كاميرا Tenda</h3><p class="pmodel" dir="ltr">Cam tenda cp3 black</p><div class="pprice">1,405 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/177bd1c3d4.jpg" loading="lazy" alt="كاميرا Tenda 2 ميجا خارجية ألوان كاملة"></div>
-<h3>كاميرا Tenda 2 ميجا خارجية ألوان كاملة</h3><p class="pmodel" dir="ltr">Cam tenda ct3 full color 2mp outdoor</p><div class="pprice">1,600 <small>ج.م</small></div></article>
+<h3>كاميرا Tenda 2 ميجا خارجية ألوان كاملة</h3><p class="pmodel" dir="ltr">Cam tenda ct3 full color 2mp outdoor</p><div class="pprice">1,595 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9f3bc096d6.jpg" loading="lazy" alt="كاميرا Tenda 10 ميجا PTZ"></div>
 <h3>كاميرا Tenda 10 ميجا PTZ</h3><p class="pmodel" dir="ltr">Cam tenda ptz 10mp ch10</p><div class="pprice">4,785 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c15f98deab.jpg" loading="lazy" alt="كاميرا Ezviz 2 ميجا"></div>
@@ -226,13 +233,13 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/1282ed3242.jpg" loading="lazy" alt="جهاز تسجيل DVR Hikvision 2 ميجا 4 قنوات"></div>
 <h3>جهاز تسجيل DVR Hikvision 2 ميجا 4 قنوات</h3><p class="pmodel" dir="ltr">Dvr Hikvision 4PORT HGHI K1 2mp/1</p><div class="pprice">2,210 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/29a954e22b.jpg" loading="lazy" alt="جهاز تسجيل DVR Hikvision 2 ميجا 4 قنوات"></div>
-<h3>جهاز تسجيل DVR Hikvision 2 ميجا 4 قنوات</h3><p class="pmodel" dir="ltr">Dvr Hikvision 4PORT HGHI M1 2mp</p><div class="pprice">2,040 <small>ج.م</small></div></article>
+<h3>جهاز تسجيل DVR Hikvision 2 ميجا 4 قنوات</h3><p class="pmodel" dir="ltr">Dvr Hikvision 4PORT HGHI M1 2mp</p><div class="pprice">2,035 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/0e92eb2781.jpg" loading="lazy" alt="جهاز تسجيل DVR Hikvision 2 ميجا 8 قنوات"></div>
 <h3>جهاز تسجيل DVR Hikvision 2 ميجا 8 قنوات</h3><p class="pmodel" dir="ltr">Dvr Hikvision 8PORT HGHI M1 2mp</p><div class="pprice">2,530 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/cd450a17e4.jpg" loading="lazy" alt="جهاز تسجيل DVR 5 ميجا 16 قنوات"></div>
 <h3>جهاز تسجيل DVR 5 ميجا 16 قنوات</h3><p class="pmodel" dir="ltr">Dvr hikvsion 16port 5mp/2mp ids-7116hqhi-m1/t</p><div class="pprice">9,900 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4d2a716d05.jpg" loading="lazy" alt="جهاز تسجيل DVR 5 ميجا 4 قنوات"></div>
-<h3>جهاز تسجيل DVR 5 ميجا 4 قنوات</h3><p class="pmodel" dir="ltr">Dvr hikvsion 4port 5mp/2mp ids-7104hqhi-m1/t</p><div class="pprice">3,745 <small>ج.م</small></div></article>
+<h3>جهاز تسجيل DVR 5 ميجا 4 قنوات</h3><p class="pmodel" dir="ltr">Dvr hikvsion 4port 5mp/2mp ids-7104hqhi-m1/t</p><div class="pprice">3,740 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/eb32b65429.jpg" loading="lazy" alt="جهاز تسجيل DVR 5 ميجا 8 قنوات"></div>
 <h3>جهاز تسجيل DVR 5 ميجا 8 قنوات</h3><p class="pmodel" dir="ltr">Dvr hikvsion 8port 5mp/2mp ids-7108hqhi-m1/s</p><div class="pprice">5,280 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/3b3dc92a36.jpg" loading="lazy" alt="جهاز تسجيل DVR Hilook 2 ميجا 16 قنوات"></div>
@@ -267,7 +274,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/7439ecf968.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable speaker model 80 (56m)</p><div class="pprice">175 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/aede15108e.jpg" loading="lazy" alt="كولر"></div>
-<h3>كولر</h3><p class="pmodel" dir="ltr">Cooler master v2 original with sticker</p><div class="pprice">500 <small>ج.م</small></div></article>
+<h3>كولر</h3><p class="pmodel" dir="ltr">Cooler master v2 original with sticker</p><div class="pprice">495 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c97f6b0b23.jpg" loading="lazy" alt="مروحة 220 فولت"></div>
 <h3>مروحة 220 فولت</h3><p class="pmodel" dir="ltr">Fan rack 220v plastic</p><div class="pprice">210 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1a551f85e7.jpg" loading="lazy" alt="راك"></div>
@@ -291,9 +298,9 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/607916ea97.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">SA cable Rg174 100m copper</p><div class="pprice">810 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b40d891f4f.jpg" loading="lazy" alt="كابل"></div>
-<h3>كابل</h3><p class="pmodel" dir="ltr">SA cable rg174 200m lava roll plastic</p><div class="pprice">1,875 <small>ج.م</small></div></article>
+<h3>كابل</h3><p class="pmodel" dir="ltr">SA cable rg174 200m lava roll plastic</p><div class="pprice">1,870 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/cce2692769.jpg" loading="lazy" alt="كابل"></div>
-<h3>كابل</h3><p class="pmodel" dir="ltr">SA cable rg174 200y power vision</p><div class="pprice">1,490 <small>ج.م</small></div></article>
+<h3>كابل</h3><p class="pmodel" dir="ltr">SA cable rg174 200y power vision</p><div class="pprice">1,485 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/0cf2b1344c.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">SA cable rg174 300m ultralink roll plastic</p><div class="pprice">2,530 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2c4dd20e76.jpg" loading="lazy" alt="كابل"></div>
@@ -305,7 +312,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/17b699efe5.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">SA Cable rg59 & rg58 high 100m normal silver/black</p><div class="pprice">870 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2ce352e7af.jpg" loading="lazy" alt="كابل"></div>
-<h3>كابل</h3><p class="pmodel" dir="ltr">SA Cable rg59 200m LAVA 96pin</p><div class="pprice">2,040 <small>ج.م</small></div></article>
+<h3>كابل</h3><p class="pmodel" dir="ltr">SA Cable rg59 200m LAVA 96pin</p><div class="pprice">2,035 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/384e10f02b.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">SA Cable rg59 200m mixmax</p><div class="pprice">1,995 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/67e58dd92d.jpg" loading="lazy" alt="كابل"></div>
@@ -357,7 +364,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/87f12d921a.jpg" loading="lazy" alt="راك"></div>
 <h3>راك</h3><p class="pmodel" dir="ltr">SA RACK CAMERA 3U</p><div class="pprice">295 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d011e3fd59.jpg" loading="lazy" alt="راك"></div>
-<h3>راك</h3><p class="pmodel" dir="ltr">Sa rack camera high 2u</p><div class="pprice">225 <small>ج.م</small></div></article>
+<h3>راك</h3><p class="pmodel" dir="ltr">Sa rack camera high 2u</p><div class="pprice">220 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/50c1fa0d77.jpg" loading="lazy" alt="ستاند"></div>
 <h3>ستاند</h3><p class="pmodel" dir="ltr">Sa stand camera 30cm 890f</p><div class="pprice">135 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ae5847a408.jpg" loading="lazy" alt="سويتش"></div>
@@ -422,9 +429,9 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/683bd6e5c7.jpg" loading="lazy" alt="شاشة 22 بوصة"></div>
 <h3>شاشة 22 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 22inch brand withoutstand gradeb</p><div class="pprice">1,240 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f2504fe2c8.jpg" loading="lazy" alt="شاشة HP 22 بوصة"></div>
-<h3>شاشة HP 22 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 22inch hp/dell gradea withoutstand</p><div class="pprice">1,545 <small>ج.م</small></div></article>
+<h3>شاشة HP 22 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 22inch hp/dell gradea withoutstand</p><div class="pprice">1,540 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7c35840f32.jpg" loading="lazy" alt="شاشة Lenovo 22 بوصة"></div>
-<h3>شاشة Lenovo 22 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 22inch lenovo frameless for tiny case gradeb without</p><div class="pprice">2,040 <small>ج.م</small></div></article>
+<h3>شاشة Lenovo 22 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 22inch lenovo frameless for tiny case gradeb without</p><div class="pprice">2,035 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/52b44c1a01.jpg" loading="lazy" alt="شاشة 22 بوصة"></div>
 <h3>شاشة 22 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 22inch mixat gradea without stand</p><div class="pprice">1,515 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/3fe132409d.jpg" loading="lazy" alt="شاشة DELL 23 بوصة"></div>
@@ -432,37 +439,37 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/dce010ea7d.jpg" loading="lazy" alt="شاشة HP"></div>
 <h3>شاشة HP</h3><p class="pmodel" dir="ltr">Monitor led 24 dell/hp (hd) ips gradeb withoout stand</p><div class="pprice">1,965 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/6a9e92f61e.jpg" loading="lazy" alt="شاشة Gigabyte 24.5 بوصة"></div>
-<h3>شاشة Gigabyte 24.5 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24.5inch gigabyte 200hz gs25f2 ek</p><div class="pprice">7,705 <small>ج.م</small></div></article>
+<h3>شاشة Gigabyte 24.5 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24.5inch gigabyte 200hz gs25f2 ek</p><div class="pprice">7,700 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/370bdfe90d.jpg" loading="lazy" alt="شاشة ASUS 24 بوصة"></div>
 <h3>شاشة ASUS 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch aoc/asus/viewsonic (hd) ips gradea</p><div class="pprice">2,200 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/97d6131455.jpg" loading="lazy" alt="شاشة ASUS 24 بوصة"></div>
 <h3>شاشة ASUS 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch asus multimedia vk246h with camera gradea</p><div class="pprice">2,365 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/84746037e3.jpg" loading="lazy" alt="شاشة DELL 24 بوصة"></div>
-<h3>شاشة DELL 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch dell frameless u2414 gradeb light</p><div class="pprice">1,930 <small>ج.م</small></div></article>
+<h3>شاشة DELL 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch dell frameless u2414 gradeb light</p><div class="pprice">1,925 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/358bc80dd8.jpg" loading="lazy" alt="شاشة DELL 24 بوصة"></div>
-<h3>شاشة DELL 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch dell framless speaker+cam gradea</p><div class="pprice">3,415 <small>ج.م</small></div></article>
+<h3>شاشة DELL 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch dell framless speaker+cam gradea</p><div class="pprice">3,410 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/6d115a5418.jpg" loading="lazy" alt="شاشة DELL 24 بوصة"></div>
-<h3>شاشة DELL 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch dell framless u2417h p2419h gradea pluss</p><div class="pprice">3,085 <small>ج.م</small></div></article>
+<h3>شاشة DELL 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch dell framless u2417h p2419h gradea pluss</p><div class="pprice">3,080 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c29d038b46.jpg" loading="lazy" alt="شاشة DELL 24 بوصة"></div>
 <h3>شاشة DELL 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor Led 24inch dell p2425hec frameless hd 100hz gradea PLUS</p><div class="pprice">4,290 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/83dd57389d.jpg" loading="lazy" alt="شاشة HP 24 بوصة"></div>
-<h3>شاشة HP 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch dell/hp hd& ips gradeb light</p><div class="pprice">1,930 <small>ج.م</small></div></article>
+<h3>شاشة HP 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch dell/hp hd& ips gradeb light</p><div class="pprice">1,925 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d12d5b5805.jpg" loading="lazy" alt="شاشة HP 24 بوصة"></div>
 <h3>شاشة HP 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch hp p24h g4 frameless 75hgz gradea plus</p><div class="pprice">3,290 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e3a8228ceb.jpg" loading="lazy" alt="شاشة HP 24 بوصة"></div>
 <h3>شاشة HP 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch hp/dell p2414 p2417 ips (no hd) without stand gradeb</p><div class="pprice">1,570 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c1674b988c.jpg" loading="lazy" alt="شاشة Lenovo 24 بوصة"></div>
-<h3>شاشة Lenovo 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch lenovo for tiny case gradeb with adaptor withoutstand</p><div class="pprice">1,820 <small>ج.م</small></div></article>
+<h3>شاشة Lenovo 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch lenovo for tiny case gradeb with adaptor withoutstand</p><div class="pprice">1,815 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/beefcdcd4b.jpg" loading="lazy" alt="شاشة Lenovo 24 بوصة"></div>
 <h3>شاشة Lenovo 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch lenovo framless with camera for tiny case gradeb</p><div class="pprice">2,420 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f4671ff2d6.jpg" loading="lazy" alt="شاشة 24 بوصة"></div>
 <h3>شاشة 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch lg/philips dvi display vga gradeg light</p><div class="pprice">2,255 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/8b5946e34a.jpg" loading="lazy" alt="شاشة 24 بوصة"></div>
-<h3>شاشة 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch mixat gradea frameless</p><div class="pprice">2,865 <small>ج.م</small></div></article>
+<h3>شاشة 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch mixat gradea frameless</p><div class="pprice">2,860 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/86c348a707.jpg" loading="lazy" alt="شاشة Viewsonic 24 بوصة"></div>
 <h3>شاشة Viewsonic 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch viewsonic hd speaker 144hz gradeb light</p><div class="pprice">2,750 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9ce2843c63.jpg" loading="lazy" alt="شاشة Viewsonic 24 بوصة"></div>
-<h3>شاشة Viewsonic 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch viewsonic hd speakers gradeb light withoutstand</p><div class="pprice">1,820 <small>ج.م</small></div></article>
+<h3>شاشة Viewsonic 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch viewsonic hd speakers gradeb light withoutstand</p><div class="pprice">1,815 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/13c3912ae3.jpg" loading="lazy" alt="شاشة Viewsonic 24 بوصة"></div>
 <h3>شاشة Viewsonic 24 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 24inch viewsonic speakers with camera gradeb</p><div class="pprice">2,145 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2d8cad73e5.jpg" loading="lazy" alt="شاشة 26 بوصة"></div>
@@ -470,21 +477,21 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/6baed7c1d2.jpg" loading="lazy" alt="شاشة DELL 27 بوصة"></div>
 <h3>شاشة DELL 27 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 27inch dell frameless 2k speaker+cam de2722de gradea</p><div class="pprice">6,355 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/bc32b66723.jpg" loading="lazy" alt="شاشة DELL 27 بوصة"></div>
-<h3>شاشة DELL 27 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 27inch dell frameless 2k u2719d gradea plus</p><div class="pprice">5,780 <small>ج.م</small></div></article>
+<h3>شاشة DELL 27 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 27inch dell frameless 2k u2719d gradea plus</p><div class="pprice">5,775 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/03177fe3b5.jpg" loading="lazy" alt="شاشة HP 27 بوصة"></div>
 <h3>شاشة HP 27 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 27inch hp elitedisplay e271i ips gradeb light without</p><div class="pprice">3,815 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/a4acd81225.jpg" loading="lazy" alt="شاشة Viewsonic 27 بوصة"></div>
 <h3>شاشة Viewsonic 27 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 27inch viewsonic vga dvi dp (tn) va2746m gradeb light withoutstand</p><div class="pprice">2,695 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1302622b5b.jpg" loading="lazy" alt="شاشة Viewsonic 27 بوصة"></div>
-<h3>شاشة Viewsonic 27 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 27inch viewsonic hd speaker ips v7 l27ads withoutstand</p><div class="pprice">3,195 <small>ج.م</small></div></article>
+<h3>شاشة Viewsonic 27 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 27inch viewsonic hd speaker ips v7 l27ads withoutstand</p><div class="pprice">3,190 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c438f024b1.jpg" loading="lazy" alt="شاشة Viewsonic 27 بوصة"></div>
-<h3>شاشة Viewsonic 27 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 27inch viewsonic hd speakers vx2703mh gradeb light withoutstand</p><div class="pprice">2,975 <small>ج.م</small></div></article>
+<h3>شاشة Viewsonic 27 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 27inch viewsonic hd speakers vx2703mh gradeb light withoutstand</p><div class="pprice">2,970 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7eb35dbe94.jpg" loading="lazy" alt="شاشة HP 32 بوصة"></div>
-<h3>شاشة HP 32 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 32inch hp z(hd dp typc) 4k gradebb frameless wthoutstand</p><div class="pprice">6,935 <small>ج.م</small></div></article>
+<h3>شاشة HP 32 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 32inch hp z(hd dp typc) 4k gradebb frameless wthoutstand</p><div class="pprice">6,930 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4665cb7373.jpg" loading="lazy" alt="شاشة 32 بوصة"></div>
 <h3>شاشة 32 بوصة</h3><p class="pmodel" dir="ltr">Monitor led 32inch iiyama prolite xb3270qs gradeb light</p><div class="pprice">8,800 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e758d833a2.jpg" loading="lazy" alt="علبة"></div>
-<h3>علبة</h3><p class="pmodel" dir="ltr">tv box android r2 16 x96 MXPRO</p><div class="pprice">1,710 <small>ج.م</small></div></article>
+<h3>علبة</h3><p class="pmodel" dir="ltr">tv box android r2 16 x96 MXPRO</p><div class="pprice">1,705 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1a551f85e7.jpg" loading="lazy" alt="رام 2 جيجا"></div>
 <h3>رام 2 جيجا</h3><p class="pmodel" dir="ltr">Tv stick android tv 4k 2g ram 16g memory</p><div class="pprice">2,420 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c7411"><div class="wrap">
 <div class="pcat"><h2>اجهزه كمبيوتر وملحقاتها</h2><span class="line"></span><span class="cnt">18 منتج</span></div>
@@ -497,11 +504,11 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/6fc81f2ed0.jpg" loading="lazy" alt="Case hp rp5800/6300"></div>
 <h3>Case hp rp5800/6300</h3><p class="pmodel" dir="ltr">Case hp rp5800/6300 i3th2 4g</p><div class="pprice">2,875 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d0afb8f014.jpg" loading="lazy" alt="Case lenovo i5th6"></div>
-<h3>Case lenovo i5th6</h3><p class="pmodel" dir="ltr">Case lenovo i5th6 tiny 8g ddr4 128g nvme</p><div class="pprice">7,430 <small>ج.م</small></div></article>
+<h3>Case lenovo i5th6</h3><p class="pmodel" dir="ltr">Case lenovo i5th6 tiny 8g ddr4 128g nvme</p><div class="pprice">7,425 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1a551f85e7.jpg" loading="lazy" alt="Case lenovo think"></div>
-<h3>Case lenovo think</h3><p class="pmodel" dir="ltr">Case lenovo think tiny i3th4 8g ddr3</p><div class="pprice">3,140 <small>ج.م</small></div></article>
+<h3>Case lenovo think</h3><p class="pmodel" dir="ltr">Case lenovo think tiny i3th4 8g ddr3</p><div class="pprice">3,135 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/fd26834422.jpg" loading="lazy" alt="Case lenovo think"></div>
-<h3>Case lenovo think</h3><p class="pmodel" dir="ltr">Case lenovo think tiny i3th7 ram4 ddr4</p><div class="pprice">4,020 <small>ج.م</small></div></article>
+<h3>Case lenovo think</h3><p class="pmodel" dir="ltr">Case lenovo think tiny i3th7 ram4 ddr4</p><div class="pprice">4,015 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7b96f207c7.jpg" loading="lazy" alt="كارت شاشة 1 جيجا"></div>
 <h3>كارت شاشة 1 جيجا</h3><p class="pmodel" dir="ltr">Graphic Card 1g ddr5 display vga</p><div class="pprice">1,205 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d3a5f2f13c.jpg" loading="lazy" alt="كارت شاشة 2 جيجا"></div>
@@ -515,7 +522,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/9b27fea53a.jpg" loading="lazy" alt="رام 2 جيجا"></div>
 <h3>رام 2 جيجا</h3><p class="pmodel" dir="ltr">Ram 2g ddr3 lap</p><div class="pprice">165 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e321394c78.jpg" loading="lazy" alt="رام 4 جيجا"></div>
-<h3>رام 4 جيجا</h3><p class="pmodel" dir="ltr">Ram 4g pc ddr3</p><div class="pprice">500 <small>ج.م</small></div></article>
+<h3>رام 4 جيجا</h3><p class="pmodel" dir="ltr">Ram 4g pc ddr3</p><div class="pprice">495 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/86afa73f28.jpg" loading="lazy" alt="رام 8 جيجا"></div>
 <h3>رام 8 جيجا</h3><p class="pmodel" dir="ltr">Ram 8g ddr4 3200patch</p><div class="pprice">3,765 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c3724971d4.jpg" loading="lazy" alt="رام 4 جيجا"></div>
@@ -523,15 +530,15 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/00a30f9275.jpg" loading="lazy" alt="رام 8 جيجا"></div>
 <h3>رام 8 جيجا</h3><p class="pmodel" dir="ltr">ram pc 8g ddr3</p><div class="pprice">1,045 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/0a54d134b7.jpg" loading="lazy" alt="رام 8 جيجا"></div>
-<h3>رام 8 جيجا</h3><p class="pmodel" dir="ltr">ram pc 8g ddr4</p><div class="pprice">3,305 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c225"><div class="wrap">
+<h3>رام 8 جيجا</h3><p class="pmodel" dir="ltr">ram pc 8g ddr4</p><div class="pprice">3,300 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c225"><div class="wrap">
 <div class="pcat"><h2>قطع غيار لابات</h2><span class="line"></span><span class="cnt">1 منتج</span></div>
 <div class="pgrid"><article class="pcard"><div class="pimg"><img src="img2/0f5b66e74b.jpg" loading="lazy" alt="هارد 250 جيجا"></div>
-<h3>هارد 250 جيجا</h3><p class="pmodel" dir="ltr">hard 250g sata</p><div class="pprice">225 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c5533"><div class="wrap">
+<h3>هارد 250 جيجا</h3><p class="pmodel" dir="ltr">hard 250g sata</p><div class="pprice">220 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c5533"><div class="wrap">
 <div class="pcat"><h2>لابات</h2><span class="line"></span><span class="cnt">16 منتج</span></div>
 <div class="pgrid"><article class="pcard"><div class="pimg"><img src="img2/1275381b6c.jpg" loading="lazy" alt="لابتوب DELL 8 جيجا"></div>
-<h3>لابتوب DELL 8 جيجا</h3><p class="pmodel" dir="ltr">laptop dell latitude 5500 i5-8265 8g/256/intel/15.6</p><div class="pprice">15,185 <small>ج.م</small></div></article>
+<h3>لابتوب DELL 8 جيجا</h3><p class="pmodel" dir="ltr">laptop dell latitude 5500 i5-8265 8g/256/intel/15.6</p><div class="pprice">15,180 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f5782d00d9.jpg" loading="lazy" alt="لابتوب DELL 8 جيجا"></div>
-<h3>لابتوب DELL 8 جيجا</h3><p class="pmodel" dir="ltr">Laptop dell latitude 5590 i5-8350 8g/256nvme/intel/15.6</p><div class="pprice">13,205 <small>ج.م</small></div></article>
+<h3>لابتوب DELL 8 جيجا</h3><p class="pmodel" dir="ltr">Laptop dell latitude 5590 i5-8350 8g/256nvme/intel/15.6</p><div class="pprice">13,200 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7c26b0469f.jpg" loading="lazy" alt="لابتوب DELL 8 جيجا"></div>
 <h3>لابتوب DELL 8 جيجا</h3><p class="pmodel" dir="ltr">Laptop dell latitude e5570 i5-6300 8g/256/intel/15.6</p><div class="pprice">9,900 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1fd16af62b.jpg" loading="lazy" alt="لابتوب DELL 8 جيجا 14 بوصة"></div>
@@ -543,23 +550,23 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/1e62c0cea4.jpg" loading="lazy" alt="لابتوب HP 8 جيجا 13 بوصة"></div>
 <h3>لابتوب HP 8 جيجا 13 بوصة</h3><p class="pmodel" dir="ltr">Laptop hp elitebook 830 g6 x360 i5-8265U 8g/256nvme/intel/13inch</p><div class="pprice">16,775 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9f0f8a7bae.jpg" loading="lazy" alt="لابتوب HP 8 جيجا"></div>
-<h3>لابتوب HP 8 جيجا</h3><p class="pmodel" dir="ltr">Laptop hp elitebook 850 g5 i5-8250 8g/256nvme/intel/15.6</p><div class="pprice">15,955 <small>ج.م</small></div></article>
+<h3>لابتوب HP 8 جيجا</h3><p class="pmodel" dir="ltr">Laptop hp elitebook 850 g5 i5-8250 8g/256nvme/intel/15.6</p><div class="pprice">15,950 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/3d4795ae4d.jpg" loading="lazy" alt="لابتوب HP 8 جيجا 15.6 بوصة"></div>
-<h3>لابتوب HP 8 جيجا 15.6 بوصة</h3><p class="pmodel" dir="ltr">Laptop hp probook 650 g5 i7-8565 8g/256nvme/intel/15.6inch</p><div class="pprice">15,130 <small>ج.م</small></div></article>
+<h3>لابتوب HP 8 جيجا 15.6 بوصة</h3><p class="pmodel" dir="ltr">Laptop hp probook 650 g5 i7-8565 8g/256nvme/intel/15.6inch</p><div class="pprice">15,125 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/352865515c.jpg" loading="lazy" alt="لابتوب Lenovo"></div>
-<h3>لابتوب Lenovo</h3><p class="pmodel" dir="ltr">Laptop lenovo yoga l13 i3-10110u/8/256/13/x360 with original pen</p><div class="pprice">13,205 <small>ج.م</small></div></article>
+<h3>لابتوب Lenovo</h3><p class="pmodel" dir="ltr">Laptop lenovo yoga l13 i3-10110u/8/256/13/x360 with original pen</p><div class="pprice">13,200 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/0a08ef7b95.jpg" loading="lazy" alt="لابتوب 8 جيجا 14 بوصة"></div>
 <h3>لابتوب 8 جيجا 14 بوصة</h3><p class="pmodel" dir="ltr">Laptop surface laptop3 i5-1035g7 8g/256nvme/14inch/touch</p><div class="pprice">18,150 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/96f4ae8d2f.jpg" loading="lazy" alt="رام 16 جيجا"></div>
 <h3>رام 16 جيجا</h3><p class="pmodel" dir="ltr">Ram 16g Ddr4 Lap used</p><div class="pprice">5,280 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/80c71c5835.jpg" loading="lazy" alt="رام 4 جيجا"></div>
-<h3>رام 4 جيجا</h3><p class="pmodel" dir="ltr">Ram 4g ddr3 lap</p><div class="pprice">500 <small>ج.م</small></div></article>
+<h3>رام 4 جيجا</h3><p class="pmodel" dir="ltr">Ram 4g ddr3 lap</p><div class="pprice">495 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/852599a99a.jpg" loading="lazy" alt="رام 8 جيجا"></div>
 <h3>رام 8 جيجا</h3><p class="pmodel" dir="ltr">Ram 8g ddr3 lap</p><div class="pprice">1,045 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b1c6164c95.jpg" loading="lazy" alt="رام 8 جيجا"></div>
 <h3>رام 8 جيجا</h3><p class="pmodel" dir="ltr">Ram 8g ddr4 lap</p><div class="pprice">2,750 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9e2248cc8b.jpg" loading="lazy" alt="رام 4 جيجا"></div>
-<h3>رام 4 جيجا</h3><p class="pmodel" dir="ltr">ram pc 4g ddr3 pc3L</p><div class="pprice">500 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c232"><div class="wrap">
+<h3>رام 4 جيجا</h3><p class="pmodel" dir="ltr">ram pc 4g ddr3 pc3L</p><div class="pprice">495 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c232"><div class="wrap">
 <div class="pcat"><h2>اكسسوارات اللاب</h2><span class="line"></span><span class="cnt">64 منتج</span></div>
 <div class="pgrid"><article class="pcard"><div class="pimg"><img src="img2/f3c024bae7.jpg" loading="lazy" alt="شنطة Bagbell"></div>
 <h3>شنطة Bagbell</h3><p class="pmodel" dir="ltr">Bag back bagbell 1090</p><div class="pprice">445 <small>ج.م</small></div></article>
@@ -699,9 +706,9 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/11b2f8c038.jpg" loading="lazy" alt="دراع Crash"></div>
 <h3>دراع Crash</h3><p class="pmodel" dir="ltr">Gamepad crash double wireless pc ps3 x5 x3</p><div class="pprice">745 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2e3dac3d27.jpg" loading="lazy" alt="دراع Crash"></div>
-<h3>دراع Crash</h3><p class="pmodel" dir="ltr">Gamepad crash double wireless pc x4</p><div class="pprice">830 <small>ج.م</small></div></article>
+<h3>دراع Crash</h3><p class="pmodel" dir="ltr">Gamepad crash double wireless pc x4</p><div class="pprice">825 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f964eb2e3a.jpg" loading="lazy" alt="دراع Crash"></div>
-<h3>دراع Crash</h3><p class="pmodel" dir="ltr">Gamepad Crash turbo cartoon gt1000 gt2000</p><div class="pprice">500 <small>ج.م</small></div></article>
+<h3>دراع Crash</h3><p class="pmodel" dir="ltr">Gamepad Crash turbo cartoon gt1000 gt2000</p><div class="pprice">495 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7dba22da14.jpg" loading="lazy" alt="دراع"></div>
 <h3>دراع</h3><p class="pmodel" dir="ltr">Gamepad ps2 gtech</p><div class="pprice">255 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/195776a62b.jpg" loading="lazy" alt="دراع Crash"></div>
@@ -737,7 +744,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/4d215dfb19.jpg" loading="lazy" alt="ماوس Gigamax"></div>
 <h3>ماوس Gigamax</h3><p class="pmodel" dir="ltr">Mouse wireless & bluetooth rechargable gigamax t36</p><div class="pprice">190 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e6a25fa3b3.jpg" loading="lazy" alt="ماوس"></div>
-<h3>ماوس</h3><p class="pmodel" dir="ltr">Mouse wireless grand w10</p><div class="pprice">115 <small>ج.م</small></div></article>
+<h3>ماوس</h3><p class="pmodel" dir="ltr">Mouse wireless grand w10</p><div class="pprice">110 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/5b510c40bc.jpg" loading="lazy" alt="ماوس HP"></div>
 <h3>ماوس HP</h3><p class="pmodel" dir="ltr">Mouse wireless hp s5000 rechargable</p><div class="pprice">165 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/da10e47ea6.jpg" loading="lazy" alt="ماوس"></div>
@@ -789,7 +796,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/4c025f1b95.jpg" loading="lazy" alt="ماوس"></div>
 <h3>ماوس</h3><p class="pmodel" dir="ltr">Wired mouse mixat good original condition</p><div class="pprice">135 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/fa45a7ab68.jpg" loading="lazy" alt="ماوس"></div>
-<h3>ماوس</h3><p class="pmodel" dir="ltr">Wired Mouse original mixat new model</p><div class="pprice">115 <small>ج.م</small></div></article>
+<h3>ماوس</h3><p class="pmodel" dir="ltr">Wired Mouse original mixat new model</p><div class="pprice">110 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/37c44342a6.jpg" loading="lazy" alt="ماوس"></div>
 <h3>ماوس</h3><p class="pmodel" dir="ltr">Wired Mouse skytech big packet</p><div class="pprice">85 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e164f7ad30.jpg" loading="lazy" alt="ماوس"></div>
@@ -812,7 +819,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/280746eb5b.jpg" loading="lazy" alt="كيبورد جيمنج Crash"></div>
 <h3>كيبورد جيمنج Crash</h3><p class="pmodel" dir="ltr">Gaming keyboard zero crash rgb zr2030 x60</p><div class="pprice">265 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/116f547b18.jpg" loading="lazy" alt="مايك Altec"></div>
-<h3>مايك Altec</h3><p class="pmodel" dir="ltr">Gaming mic altec lansing algr5801</p><div class="pprice">830 <small>ج.م</small></div></article>
+<h3>مايك Altec</h3><p class="pmodel" dir="ltr">Gaming mic altec lansing algr5801</p><div class="pprice">825 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/5fee94e32b.jpg" loading="lazy" alt="ماوس جيمنج Aula"></div>
 <h3>ماوس جيمنج Aula</h3><p class="pmodel" dir="ltr">Gaming mouse Aula s20 gaming metal</p><div class="pprice">260 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7c60cac193.jpg" loading="lazy" alt="ماوس جيمنج Genius"></div>
@@ -830,7 +837,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/83a9ebcac0.jpg" loading="lazy" alt="ماوس جيمنج Redragon"></div>
 <h3>ماوس جيمنج Redragon</h3><p class="pmodel" dir="ltr">Gaming mouse Redragon cobra m711</p><div class="pprice">910 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/da3d0d259f.jpg" loading="lazy" alt="ماوس جيمنج Redragon 42 جيجا"></div>
-<h3>ماوس جيمنج Redragon 42 جيجا</h3><p class="pmodel" dir="ltr">Gaming mouse redragon m724 12400dpi 42g</p><div class="pprice">940 <small>ج.م</small></div></article>
+<h3>ماوس جيمنج Redragon 42 جيجا</h3><p class="pmodel" dir="ltr">Gaming mouse redragon m724 12400dpi 42g</p><div class="pprice">935 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d8afcc566e.jpg" loading="lazy" alt="ماوس جيمنج Technozone"></div>
 <h3>ماوس جيمنج Technozone</h3><p class="pmodel" dir="ltr">Gaming mouse technozone v66</p><div class="pprice">550 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/5b11324330.jpg" loading="lazy" alt="ماوس جيمنج Technozone"></div>
@@ -842,7 +849,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/76687064b0.jpg" loading="lazy" alt="ماوس جيمنج Crash"></div>
 <h3>ماوس جيمنج Crash</h3><p class="pmodel" dir="ltr">Gaming mouse+keyboard crash x200 metal k513</p><div class="pprice">430 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/6a7cd40cf9.jpg" loading="lazy" alt="هيدفون"></div>
-<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gamingsomic gs301 USB 2aux+usb 7.1</p><div class="pprice">885 <small>ج.م</small></div></article>
+<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gamingsomic gs301 USB 2aux+usb 7.1</p><div class="pprice">880 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1572401e71.jpg" loading="lazy" alt="هيدفون"></div>
 <h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming v2000 2aux+usb</p><div class="pprice">510 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/68f8f0eead.jpg" loading="lazy" alt="هيدفون Aula"></div>
@@ -854,11 +861,11 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/fe949fc7bd.jpg" loading="lazy" alt="هيدفون"></div>
 <h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming fantech chief II hg20 3.5mm+usb black</p><div class="pprice">1,100 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/0d6f810706.jpg" loading="lazy" alt="هيدفون"></div>
-<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming fantech flash hq53 3.5mm+usb white</p><div class="pprice">830 <small>ج.م</small></div></article>
+<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming fantech flash hq53 3.5mm+usb white</p><div class="pprice">825 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9959ee5606.jpg" loading="lazy" alt="هيدفون"></div>
 <h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming fantech mars iihq54 black 3.5 +convert</p><div class="pprice">550 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/5c741a0b6d.jpg" loading="lazy" alt="هيدفون"></div>
-<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming fantech portal hq55 3.5mm+usb</p><div class="pprice">775 <small>ج.م</small></div></article>
+<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming fantech portal hq55 3.5mm+usb</p><div class="pprice">770 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/799fc2bb74.jpg" loading="lazy" alt="هيدفون"></div>
 <h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming fantech valar II mh89 1aux black</p><div class="pprice">950 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/aa20de01a3.jpg" loading="lazy" alt="هيدفون"></div>
@@ -882,9 +889,9 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/06bc1832c2.jpg" loading="lazy" alt="هيدفون"></div>
 <h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming somic g926</p><div class="pprice">1,045 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/bd9df7b87b.jpg" loading="lazy" alt="هيدفون"></div>
-<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming somic G938 usb VIRTUL 7.1</p><div class="pprice">995 <small>ج.م</small></div></article>
+<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming somic G938 usb VIRTUL 7.1</p><div class="pprice">990 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/71b130f770.jpg" loading="lazy" alt="هيدفون"></div>
-<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming somic g951 usb7.1</p><div class="pprice">1,655 <small>ج.م</small></div></article>
+<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming somic g951 usb7.1</p><div class="pprice">1,650 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/81821b9727.jpg" loading="lazy" alt="هيدفون"></div>
 <h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming somic gs401 usb+1aux</p><div class="pprice">1,100 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/fd0fa1cf14.jpg" loading="lazy" alt="هيدفون"></div>
@@ -892,15 +899,15 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/46a5cad29f.jpg" loading="lazy" alt="هيدفون"></div>
 <h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming somic VR360 1AUX 7.1 NO RGB</p><div class="pprice">910 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/8a92e8a82a.jpg" loading="lazy" alt="هيدفون"></div>
-<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming tdagger rgh206</p><div class="pprice">830 <small>ج.م</small></div></article>
+<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone gaming tdagger rgh206</p><div class="pprice">825 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ac81ee27b7.jpg" loading="lazy" alt="هيدفون"></div>
 <h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone ovann x80 2aux+usb</p><div class="pprice">540 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f124915035.jpg" loading="lazy" alt="هيدفون"></div>
-<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone somic g939 air usb 7.1</p><div class="pprice">1,655 <small>ج.م</small></div></article>
+<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone somic g939 air usb 7.1</p><div class="pprice">1,650 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ceb7dc5c81.jpg" loading="lazy" alt="فلاشة"></div>
 <h3>فلاشة</h3><p class="pmodel" dir="ltr">Headpohne gaming fantech flash hq53 3.5mm+usb black</p><div class="pprice">760 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1348c09c3b.jpg" loading="lazy" alt="يو اس بي"></div>
-<h3>يو اس بي</h3><p class="pmodel" dir="ltr">Headpohne gaming fantech orbit hg25 black 7.1 usb</p><div class="pprice">940 <small>ج.م</small></div></article>
+<h3>يو اس بي</h3><p class="pmodel" dir="ltr">Headpohne gaming fantech orbit hg25 black 7.1 usb</p><div class="pprice">935 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/890b165c39.jpg" loading="lazy" alt="كيبورد وماوس Crash"></div>
 <h3>كيبورد وماوس Crash</h3><p class="pmodel" dir="ltr">Kb+mouse gaming crash x90</p><div class="pprice">315 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/94e7c60eb3.jpg" loading="lazy" alt="كيبورد وماوس"></div>
@@ -918,15 +925,15 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/4abd3024ae.jpg" loading="lazy" alt="كيبورد"></div>
 <h3>كيبورد</h3><p class="pmodel" dir="ltr">Mechanical keyboard k101 blue switch</p><div class="pprice">760 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1d8825efb2.jpg" loading="lazy" alt="كيبورد"></div>
-<h3>كيبورد</h3><p class="pmodel" dir="ltr">Mechanical keyboard koniks gmk236 Detachable Cable blue switch</p><div class="pprice">720 <small>ج.م</small></div></article>
+<h3>كيبورد</h3><p class="pmodel" dir="ltr">Mechanical keyboard koniks gmk236 Detachable Cable blue switch</p><div class="pprice">715 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/43c52a6175.jpg" loading="lazy" alt="كيبورد"></div>
 <h3>كيبورد</h3><p class="pmodel" dir="ltr">Mechanical keyboard koniks gmk249 blue switch</p><div class="pprice">1,080 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/436be5aefc.jpg" loading="lazy" alt="كيبورد"></div>
 <h3>كيبورد</h3><p class="pmodel" dir="ltr">Mechanical keyboard koniks gmk311a bluetooth wireless wired</p><div class="pprice">1,320 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4650438e3b.jpg" loading="lazy" alt="كيبورد"></div>
-<h3>كيبورد</h3><p class="pmodel" dir="ltr">Mechanical keyboard lm2104 k880 blue switch</p><div class="pprice">885 <small>ج.م</small></div></article>
+<h3>كيبورد</h3><p class="pmodel" dir="ltr">Mechanical keyboard lm2104 k880 blue switch</p><div class="pprice">880 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1e58dee3eb.jpg" loading="lazy" alt="كيبورد"></div>
-<h3>كيبورد</h3><p class="pmodel" dir="ltr">Mechanical keyboard onikuma g55 brown switch</p><div class="pprice">940 <small>ج.م</small></div></article>
+<h3>كيبورد</h3><p class="pmodel" dir="ltr">Mechanical keyboard onikuma g55 brown switch</p><div class="pprice">935 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/44351ba4f9.jpg" loading="lazy" alt="كيبورد"></div>
 <h3>كيبورد</h3><p class="pmodel" dir="ltr">Mechanical keyboard tdagger tgk313 red</p><div class="pprice">1,025 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/8b70348c88.jpg" loading="lazy" alt="كيبورد"></div>
@@ -941,13 +948,13 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <h3>باد</h3><p class="pmodel" dir="ltr">pad rgb small 25*35</p><div class="pprice">255 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c235"><div class="wrap">
 <div class="pcat"><h2>الكونفرتات</h2><span class="line"></span><span class="cnt">67 منتج</span></div>
 <div class="pgrid"><article class="pcard"><div class="pimg"><img src="img2/aa1840cd59.jpg" loading="lazy" alt="كاست"></div>
-<h3>كاست</h3><p class="pmodel" dir="ltr">any cast chrome cast m9</p><div class="pprice">390 <small>ج.م</small></div></article>
+<h3>كاست</h3><p class="pmodel" dir="ltr">any cast chrome cast m9</p><div class="pprice">385 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/df8e78ea2c.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable 15pin male to 2 15pin female</p><div class="pprice">120 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9088400a18.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable Display to Display 1.8 1080p poriginal</p><div class="pprice">135 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/90e8393f85.jpg" loading="lazy" alt="كابل"></div>
-<h3>كابل</h3><p class="pmodel" dir="ltr">Cable display to display good copy original</p><div class="pprice">115 <small>ج.م</small></div></article>
+<h3>كابل</h3><p class="pmodel" dir="ltr">Cable display to display good copy original</p><div class="pprice">110 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c37c1d9602.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable display to display original 4k</p><div class="pprice">155 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9cc047a620.jpg" loading="lazy" alt="كابل"></div>
@@ -959,7 +966,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/236f75c018.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable hd to dp high 1.8 4k</p><div class="pprice">660 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/3d8ac09547.jpg" loading="lazy" alt="كابل"></div>
-<h3>كابل</h3><p class="pmodel" dir="ltr">cable hd to dvi</p><div class="pprice">115 <small>ج.م</small></div></article>
+<h3>كابل</h3><p class="pmodel" dir="ltr">cable hd to dvi</p><div class="pprice">110 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7f80cd2cea.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable hd to vga direct 1.8m</p><div class="pprice">155 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b58ac16584.jpg" loading="lazy" alt="كابل"></div>
@@ -1061,7 +1068,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/0d069f7276.jpg" loading="lazy" alt="سبليتر"></div>
 <h3>سبليتر</h3><p class="pmodel" dir="ltr">hd splitter 4p</p><div class="pprice">305 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/69d3cc11f5.jpg" loading="lazy" alt="سبليتر"></div>
-<h3>سبليتر</h3><p class="pmodel" dir="ltr">Hd splitter 8port 4k green</p><div class="pprice">885 <small>ج.م</small></div></article>
+<h3>سبليتر</h3><p class="pmodel" dir="ltr">Hd splitter 8port 4k green</p><div class="pprice">880 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/14b407c38b.jpg" loading="lazy" alt="هَب"></div>
 <h3>هَب</h3><p class="pmodel" dir="ltr">Hub typec + micro to card reader +usb +typec</p><div class="pprice">265 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/df2b401781.jpg" loading="lazy" alt="سبليتر"></div>
@@ -1073,7 +1080,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/dc9af3896e.jpg" loading="lazy" alt="سبليتر"></div>
 <h3>سبليتر</h3><p class="pmodel" dir="ltr">splitter vga 8p</p><div class="pprice">580 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4724f39b4f.jpg" loading="lazy" alt="سويتش"></div>
-<h3>سويتش</h3><p class="pmodel" dir="ltr">switch hd 5 port</p><div class="pprice">390 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c220"><div class="wrap">
+<h3>سويتش</h3><p class="pmodel" dir="ltr">switch hd 5 port</p><div class="pprice">385 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c220"><div class="wrap">
 <div class="pcat"><h2>كابلات USB وباور وصوت وVGA وHDMI وشبكات</h2><span class="line"></span><span class="cnt">91 منتج</span></div>
 <div class="pgrid"><article class="pcard"><div class="pimg"><img src="img2/f6bd0be247.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable audio 1*1 normal</p><div class="pprice">25 <small>ج.م</small></div></article>
@@ -1090,7 +1097,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/babed143de.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable audio extension 6ft</p><div class="pprice">35 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ee75d6c1bf.jpg" loading="lazy" alt="كابل Blink"></div>
-<h3>كابل Blink</h3><p class="pmodel" dir="ltr">Cable BLINK 305m cat6</p><div class="pprice">1,600 <small>ج.م</small></div></article>
+<h3>كابل Blink</h3><p class="pmodel" dir="ltr">Cable BLINK 305m cat6</p><div class="pprice">1,595 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f1d8346b78.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable caset 2pin china high</p><div class="pprice">40 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ef16ea8135.jpg" loading="lazy" alt="كابل"></div>
@@ -1108,7 +1115,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/b038891e6b.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable hd 4k 15m</p><div class="pprice">430 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b56ae9f853.jpg" loading="lazy" alt="كابل"></div>
-<h3>كابل</h3><p class="pmodel" dir="ltr">Cable hd 4k 30m</p><div class="pprice">885 <small>ج.م</small></div></article>
+<h3>كابل</h3><p class="pmodel" dir="ltr">Cable hd 4k 30m</p><div class="pprice">880 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/46f947389f.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable hd 4k lshape 3m</p><div class="pprice">125 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b377a7fa59.jpg" loading="lazy" alt="كابل"></div>
@@ -1142,7 +1149,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/1a551f85e7.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable network cat6 25m</p><div class="pprice">215 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9f2ea95a73.jpg" loading="lazy" alt="كابل Hikvision"></div>
-<h3>كابل Hikvision</h3><p class="pmodel" dir="ltr">cable network cat6 305 hikvision ds1ln6 uu/cca grey</p><div class="pprice">3,580 <small>ج.م</small></div></article>
+<h3>كابل Hikvision</h3><p class="pmodel" dir="ltr">cable network cat6 305 hikvision ds1ln6 uu/cca grey</p><div class="pprice">3,575 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/720caf14a3.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">cable network cat6 30m</p><div class="pprice">220 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/22a2053b10.jpg" loading="lazy" alt="كابل"></div>
@@ -1168,7 +1175,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/40a031d1c6.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable network ready 15m (80cm)</p><div class="pprice">85 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/3620fbd206.jpg" loading="lazy" alt="كابل"></div>
-<h3>كابل</h3><p class="pmodel" dir="ltr">Cable network ready 20m (80cm)</p><div class="pprice">115 <small>ج.م</small></div></article>
+<h3>كابل</h3><p class="pmodel" dir="ltr">Cable network ready 20m (80cm)</p><div class="pprice">110 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d76220633f.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable network ready 30m (80cm)</p><div class="pprice">140 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c8367a2778.jpg" loading="lazy" alt="كابل"></div>
@@ -1275,23 +1282,23 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/188321a525.jpg" loading="lazy" alt="فلاشة Kingmax 16 جيجا"></div>
 <h3>فلاشة Kingmax 16 جيجا</h3><p class="pmodel" dir="ltr">Flash memory kingmax swivl 16g s3</p><div class="pprice">260 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/3e49e20642.jpg" loading="lazy" alt="فلاشة Kingmax 8 جيجا"></div>
-<h3>فلاشة Kingmax 8 جيجا</h3><p class="pmodel" dir="ltr">Flash memory kingmax swivl 8G s1 s2</p><div class="pprice">225 <small>ج.م</small></div></article>
+<h3>فلاشة Kingmax 8 جيجا</h3><p class="pmodel" dir="ltr">Flash memory kingmax swivl 8G s1 s2</p><div class="pprice">220 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e690fcacd2.jpg" loading="lazy" alt="فلاشة Kingmax 8 جيجا"></div>
 <h3>فلاشة Kingmax 8 جيجا</h3><p class="pmodel" dir="ltr">Flash memory kingmax swivl 8g s3</p><div class="pprice">245 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/a896421133.jpg" loading="lazy" alt="فلاشة 64 جيجا"></div>
 <h3>فلاشة 64 جيجا</h3><p class="pmodel" dir="ltr">Flash memory kingstone dtxs 64g 3.2</p><div class="pprice">465 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/339ff262a6.jpg" loading="lazy" alt="فلاشة Redragon 64 جيجا"></div>
-<h3>فلاشة Redragon 64 جيجا</h3><p class="pmodel" dir="ltr">Flash memory redragon 64g usb3.0 u1</p><div class="pprice">445 <small>ج.م</small></div></article>
+<h3>فلاشة Redragon 64 جيجا</h3><p class="pmodel" dir="ltr">Flash memory redragon 64g usb3.0 u1</p><div class="pprice">440 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/92d44cec7e.jpg" loading="lazy" alt="فلاشة Redragon 32 جيجا"></div>
 <h3>فلاشة Redragon 32 جيجا</h3><p class="pmodel" dir="ltr">Flash redragon 32g usb3.0 ru015d</p><div class="pprice">370 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/a1021c74c4.jpg" loading="lazy" alt="هارد 1 تيرا"></div>
-<h3>هارد 1 تيرا</h3><p class="pmodel" dir="ltr">Hard 1tera segate baracoda skyhock slim months warranty</p><div class="pprice">2,865 <small>ج.م</small></div></article>
+<h3>هارد 1 تيرا</h3><p class="pmodel" dir="ltr">Hard 1tera segate baracoda skyhock slim months warranty</p><div class="pprice">2,860 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e4dcb91673.jpg" loading="lazy" alt="هارد 1 تيرا"></div>
-<h3>هارد 1 تيرا</h3><p class="pmodel" dir="ltr">Hard 1tera segate slim warranty 5months</p><div class="pprice">2,865 <small>ج.م</small></div></article>
+<h3>هارد 1 تيرا</h3><p class="pmodel" dir="ltr">Hard 1tera segate slim warranty 5months</p><div class="pprice">2,860 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4f62542c20.jpg" loading="lazy" alt="هارد 4 تيرا"></div>
-<h3>هارد 4 تيرا</h3><p class="pmodel" dir="ltr">Hard 4tera purble 1week</p><div class="pprice">6,605 <small>ج.م</small></div></article>
+<h3>هارد 4 تيرا</h3><p class="pmodel" dir="ltr">Hard 4tera purble 1week</p><div class="pprice">6,600 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/eb1efa93c3.jpg" loading="lazy" alt="هارد 2 تيرا"></div>
-<h3>هارد 2 تيرا</h3><p class="pmodel" dir="ltr">hard hdd 2tera 1week wd black</p><div class="pprice">3,305 <small>ج.م</small></div></article>
+<h3>هارد 2 تيرا</h3><p class="pmodel" dir="ltr">hard hdd 2tera 1week wd black</p><div class="pprice">3,300 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/72e7507579.jpg" loading="lazy" alt="هارد 2 تيرا"></div>
 <h3>هارد 2 تيرا</h3><p class="pmodel" dir="ltr">Hard hdd 2tera segate 5months</p><div class="pprice">4,950 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/6eda301f86.jpg" loading="lazy" alt="هارد 2 تيرا"></div>
@@ -1305,11 +1312,11 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/5377979069.jpg" loading="lazy" alt="هارد 250 جيجا"></div>
 <h3>هارد 250 جيجا</h3><p class="pmodel" dir="ltr">Hard hdd lap 250g</p><div class="pprice">465 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d24b0bb929.jpg" loading="lazy" alt="هارد 500 جيجا"></div>
-<h3>هارد 500 جيجا</h3><p class="pmodel" dir="ltr">hard hdd lap 500g</p><div class="pprice">995 <small>ج.م</small></div></article>
+<h3>هارد 500 جيجا</h3><p class="pmodel" dir="ltr">hard hdd lap 500g</p><div class="pprice">990 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/fa43cd90ad.jpg" loading="lazy" alt="هارد 1 تيرا"></div>
 <h3>هارد 1 تيرا</h3><p class="pmodel" dir="ltr">Hard hdd purble 1tera 6months</p><div class="pprice">2,775 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9a424cc676.jpg" loading="lazy" alt="هارد Samsung 5 تيرا"></div>
-<h3>هارد Samsung 5 تيرا</h3><p class="pmodel" dir="ltr">Hard hdd samsung 1.5tera 5months</p><div class="pprice">3,580 <small>ج.م</small></div></article>
+<h3>هارد Samsung 5 تيرا</h3><p class="pmodel" dir="ltr">Hard hdd samsung 1.5tera 5months</p><div class="pprice">3,575 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9f73df4f0b.jpg" loading="lazy" alt="هارد 500 جيجا"></div>
 <h3>هارد 500 جيجا</h3><p class="pmodel" dir="ltr">Hard hdd segate 500g new months warranty</p><div class="pprice">815 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b3cfb5e98c.jpg" loading="lazy" alt="هارد 128 جيجا"></div>
@@ -1327,21 +1334,21 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/595456b85c.jpg" loading="lazy" alt="هارد Hiksemi 256 جيجا"></div>
 <h3>هارد Hiksemi 256 جيجا</h3><p class="pmodel" dir="ltr">Hard ssd 256g hiksemi</p><div class="pprice">2,475 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/efd0c9bc21.jpg" loading="lazy" alt="هارد 500 جيجا"></div>
-<h3>هارد 500 جيجا</h3><p class="pmodel" dir="ltr">hard ssd brand up 90% 500g</p><div class="pprice">3,085 <small>ج.م</small></div></article>
+<h3>هارد 500 جيجا</h3><p class="pmodel" dir="ltr">hard ssd brand up 90% 500g</p><div class="pprice">3,080 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1a551f85e7.jpg" loading="lazy" alt="هارد"></div>
-<h3>هارد</h3><p class="pmodel" dir="ltr">Hard ssd m2 256</p><div class="pprice">1,820 <small>ج.م</small></div></article>
+<h3>هارد</h3><p class="pmodel" dir="ltr">Hard ssd m2 256</p><div class="pprice">1,815 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1d5356445b.jpg" loading="lazy" alt="ميموري Hikvision 32 جيجا"></div>
-<h3>ميموري Hikvision 32 جيجا</h3><p class="pmodel" dir="ltr">Memory 32g c1 hikvision class 10</p><div class="pprice">390 <small>ج.م</small></div></article>
+<h3>ميموري Hikvision 32 جيجا</h3><p class="pmodel" dir="ltr">Memory 32g c1 hikvision class 10</p><div class="pprice">385 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/0f9035bf2f.jpg" loading="lazy" alt="ميموري Hikvision 64 جيجا"></div>
 <h3>ميموري Hikvision 64 جيجا</h3><p class="pmodel" dir="ltr">Memory 64g hikvision c1 t1 class 10</p><div class="pprice">690 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2ed6f58e11.jpg" loading="lazy" alt="ميموري Acer 128 جيجا"></div>
 <h3>ميموري Acer 128 جيجا</h3><p class="pmodel" dir="ltr">Memory card 128g acer msc100 class10 u3</p><div class="pprice">1,210 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f89601fbe9.jpg" loading="lazy" alt="ميموري Redragon 128 جيجا"></div>
-<h3>ميموري Redragon 128 جيجا</h3><p class="pmodel" dir="ltr">Memory card redragon 128g class10 u1</p><div class="pprice">940 <small>ج.م</small></div></article>
+<h3>ميموري Redragon 128 جيجا</h3><p class="pmodel" dir="ltr">Memory card redragon 128g class10 u1</p><div class="pprice">935 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e5a44f39e6.jpg" loading="lazy" alt="ميموري Uniview 64 جيجا"></div>
 <h3>ميموري Uniview 64 جيجا</h3><p class="pmodel" dir="ltr">Memory card uniview 64g class10</p><div class="pprice">630 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d6e4e9ff78.jpg" loading="lazy" alt="ميموري 32 جيجا"></div>
-<h3>ميموري 32 جيجا</h3><p class="pmodel" dir="ltr">Memory evo 32g class10</p><div class="pprice">445 <small>ج.م</small></div></article>
+<h3>ميموري 32 جيجا</h3><p class="pmodel" dir="ltr">Memory evo 32g class10</p><div class="pprice">440 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/14493f6c20.jpg" loading="lazy" alt="ميموري 64 جيجا"></div>
 <h3>ميموري 64 جيجا</h3><p class="pmodel" dir="ltr">Memory kingstone 64g class10 china copy</p><div class="pprice">375 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c5414"><div class="wrap">
 <div class="pcat"><h2>ادوات شغل</h2><span class="line"></span><span class="cnt">2 منتج</span></div>
@@ -1463,7 +1470,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/7d4413cc73.jpg" loading="lazy" alt="مشترك كهرباء"></div>
 <h3>مشترك كهرباء</h3><p class="pmodel" dir="ltr">power strip grand 4m bag</p><div class="pprice">165 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/716a6c7bf8.jpg" loading="lazy" alt="مشترك كهرباء"></div>
-<h3>مشترك كهرباء</h3><p class="pmodel" dir="ltr">Power strip Grand 4port 1.5</p><div class="pprice">115 <small>ج.م</small></div></article>
+<h3>مشترك كهرباء</h3><p class="pmodel" dir="ltr">Power strip Grand 4port 1.5</p><div class="pprice">110 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/13e8b92460.jpg" loading="lazy" alt="مشترك كهرباء"></div>
 <h3>مشترك كهرباء</h3><p class="pmodel" dir="ltr">Power strip grand 4port 3m</p><div class="pprice">165 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2b531c098d.jpg" loading="lazy" alt="مشترك كهرباء"></div>
@@ -1513,7 +1520,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/d088ed582b.jpg" loading="lazy" alt="يو اس بي"></div>
 <h3>يو اس بي</h3><p class="pmodel" dir="ltr">Usb card lan usb3 10/100/1000</p><div class="pprice">320 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/cf26d12621.jpg" loading="lazy" alt="يو اس بي"></div>
-<h3>يو اس بي</h3><p class="pmodel" dir="ltr">Usb card lan wireless tvmax 802</p><div class="pprice">225 <small>ج.م</small></div></article>
+<h3>يو اس بي</h3><p class="pmodel" dir="ltr">Usb card lan wireless tvmax 802</p><div class="pprice">220 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/31630f816a.jpg" loading="lazy" alt="يو اس بي"></div>
 <h3>يو اس بي</h3><p class="pmodel" dir="ltr">USB card sound apple</p><div class="pprice">65 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1fcc981efe.jpg" loading="lazy" alt="يو اس بي Tplink"></div>
@@ -1542,7 +1549,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/b112fb5155.jpg" loading="lazy" alt="اكسس بوينت"></div>
 <h3>اكسس بوينت</h3><p class="pmodel" dir="ltr">Na acess point range extender 850</p><div class="pprice">785 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9e07b003b7.jpg" loading="lazy" alt="اكسس بوينت Tplink"></div>
-<h3>اكسس بوينت Tplink</h3><p class="pmodel" dir="ltr">NA acess point tplink AC1200 Archer C54</p><div class="pprice">1,600 <small>ج.م</small></div></article>
+<h3>اكسس بوينت Tplink</h3><p class="pmodel" dir="ltr">NA acess point tplink AC1200 Archer C54</p><div class="pprice">1,595 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/bd764c8d61.jpg" loading="lazy" alt="زرادية"></div>
 <h3>زرادية</h3><p class="pmodel" dir="ltr">NA araga high m500</p><div class="pprice">235 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9d6f0165ca.jpg" loading="lazy" alt="زرادية"></div>
@@ -1588,11 +1595,11 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/a9874d6af1.jpg" loading="lazy" alt="سويتش Hikvision"></div>
 <h3>سويتش Hikvision</h3><p class="pmodel" dir="ltr">Na Switch hikvision ds3e0106mp e/m/poe 4port</p><div class="pprice">1,265 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/bc6b8258e1.jpg" loading="lazy" alt="سويتش Hikvision"></div>
-<h3>سويتش Hikvision</h3><p class="pmodel" dir="ltr">Na Switch hikvision ds3e0110mp e/m/poe 8port</p><div class="pprice">1,600 <small>ج.م</small></div></article>
+<h3>سويتش Hikvision</h3><p class="pmodel" dir="ltr">Na Switch hikvision ds3e0110mp e/m/poe 8port</p><div class="pprice">1,595 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/14c7c09c94.jpg" loading="lazy" alt="سويتش Netis"></div>
 <h3>سويتش Netis</h3><p class="pmodel" dir="ltr">Na switch netis 8port 10/100</p><div class="pprice">465 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e2e13d58be.jpg" loading="lazy" alt="سويتش Tplink"></div>
-<h3>سويتش Tplink</h3><p class="pmodel" dir="ltr">NA Switch tplink 5port 1005</p><div class="pprice">500 <small>ج.م</small></div></article>
+<h3>سويتش Tplink</h3><p class="pmodel" dir="ltr">NA Switch tplink 5port 1005</p><div class="pprice">495 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/a5056ee078.jpg" loading="lazy" alt="سويتش Tplink"></div>
 <h3>سويتش Tplink</h3><p class="pmodel" dir="ltr">NA Switch tplink 8port 1008</p><div class="pprice">600 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b85665c151.jpg" loading="lazy" alt="تليفون"></div>
@@ -1607,7 +1614,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/73c5bc2716.jpg" loading="lazy" alt="قارئ باركود Syble"></div>
 <h3>قارئ باركود Syble</h3><p class="pmodel" dir="ltr">Barcode scanner syble xbd35rb 2d wireless</p><div class="pprice">2,530 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9a139effa6.jpg" loading="lazy" alt="درج كاشير"></div>
-<h3>درج كاشير</h3><p class="pmodel" dir="ltr">cash drawer 5.5kg (4.8kg) 5c upos x3 GPOS</p><div class="pprice">1,930 <small>ج.م</small></div></article>
+<h3>درج كاشير</h3><p class="pmodel" dir="ltr">cash drawer 5.5kg (4.8kg) 5c upos x3 GPOS</p><div class="pprice">1,925 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9965567e1c.jpg" loading="lazy" alt="درج كاشير"></div>
 <h3>درج كاشير</h3><p class="pmodel" dir="ltr">Cash drawer 6.5kg (6kg) upos x4</p><div class="pprice">2,270 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1fb06782ac.jpg" loading="lazy" alt="درج كاشير"></div>
@@ -1623,23 +1630,23 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/c28264d859.jpg" loading="lazy" alt="طابعة Xprinter"></div>
 <h3>طابعة Xprinter</h3><p class="pmodel" dir="ltr">Printer barcode casher xprinter 370b</p><div class="pprice">4,290 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/52462747f8.jpg" loading="lazy" alt="طابعة Xprinter"></div>
-<h3>طابعة Xprinter</h3><p class="pmodel" dir="ltr">Printer barcode xprinter 233b</p><div class="pprice">2,865 <small>ج.م</small></div></article>
+<h3>طابعة Xprinter</h3><p class="pmodel" dir="ltr">Printer barcode xprinter 233b</p><div class="pprice">2,860 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b1b7a9aca3.jpg" loading="lazy" alt="طابعة Xprinter"></div>
 <h3>طابعة Xprinter</h3><p class="pmodel" dir="ltr">Printer barcode xprinter 246b</p><div class="pprice">2,310 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/851ea3eaaf.jpg" loading="lazy" alt="طابعة Xprinter"></div>
 <h3>طابعة Xprinter</h3><p class="pmodel" dir="ltr">Printer casher xprinter 80u</p><div class="pprice">1,790 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7d59e8d95b.jpg" loading="lazy" alt="طابعة Xprinter"></div>
-<h3>طابعة Xprinter</h3><p class="pmodel" dir="ltr">Printer casher xprinter 80u lan</p><div class="pprice">1,875 <small>ج.م</small></div></article>
+<h3>طابعة Xprinter</h3><p class="pmodel" dir="ltr">Printer casher xprinter 80u lan</p><div class="pprice">1,870 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/aa05c74b89.jpg" loading="lazy" alt="طابعة Xprinter"></div>
 <h3>طابعة Xprinter</h3><p class="pmodel" dir="ltr">Printer casher xprinter k200l usb+lan</p><div class="pprice">2,530 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4612540711.jpg" loading="lazy" alt="طابعة Xprinter"></div>
 <h3>طابعة Xprinter</h3><p class="pmodel" dir="ltr">Printer casher xprinter q807k usb+lan</p><div class="pprice">2,145 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b10453fd84.jpg" loading="lazy" alt="طابعة Xprinter"></div>
-<h3>طابعة Xprinter</h3><p class="pmodel" dir="ltr">Printer casher xprinter xp328 bluetooth</p><div class="pprice">3,415 <small>ج.م</small></div></article>
+<h3>طابعة Xprinter</h3><p class="pmodel" dir="ltr">Printer casher xprinter xp328 bluetooth</p><div class="pprice">3,410 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e1b5f3e793.jpg" loading="lazy" alt="سكانر"></div>
 <h3>سكانر</h3><p class="pmodel" dir="ltr">scanner 2d upos up990 green light 2lens image sens mobile det</p><div class="pprice">2,585 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c03c145ea1.jpg" loading="lazy" alt="سكانر"></div>
-<h3>سكانر</h3><p class="pmodel" dir="ltr">scanner datalogic qw2100 qw2120 qw2200 qw2220</p><div class="pprice">2,865 <small>ج.م</small></div></article>
+<h3>سكانر</h3><p class="pmodel" dir="ltr">scanner datalogic qw2100 qw2120 qw2200 qw2220</p><div class="pprice">2,860 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/3638e0cbc8.jpg" loading="lazy" alt="سكانر"></div>
 <h3>سكانر</h3><p class="pmodel" dir="ltr">Scanner Gpos 2D g11 + stand</p><div class="pprice">1,320 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1a551f85e7.jpg" loading="lazy" alt="سكانر"></div>
@@ -1664,7 +1671,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/86d29f3b8f.jpg" loading="lazy" alt="أمبليفاير"></div>
 <h3>أمبليفاير</h3><p class="pmodel" dir="ltr">Amplifier 4ch up to 8ch</p><div class="pprice">1,075 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7e41f154d8.jpg" loading="lazy" alt="أمبليفاير"></div>
-<h3>أمبليفاير</h3><p class="pmodel" dir="ltr">Amplifier master mt-ba-220X</p><div class="pprice">1,820 <small>ج.م</small></div></article>
+<h3>أمبليفاير</h3><p class="pmodel" dir="ltr">Amplifier master mt-ba-220X</p><div class="pprice">1,815 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c4a6bcd296.jpg" loading="lazy" alt="سماعة سقف 6 بوصة"></div>
 <h3>سماعة سقف 6 بوصة</h3><p class="pmodel" dir="ltr">Ceiling speaker big 6inch 20cm</p><div class="pprice">355 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c91c3341f0.jpg" loading="lazy" alt="سماعة سقف 6 بوصة"></div>
@@ -1676,9 +1683,9 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/cbc2d1189a.jpg" loading="lazy" alt="مايك"></div>
 <h3>مايك</h3><p class="pmodel" dir="ltr">Mic sub tray</p><div class="pprice">155 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/346d3f3685.jpg" loading="lazy" alt="مايك"></div>
-<h3>مايك</h3><p class="pmodel" dir="ltr">Mic sub wireless rechargable zqs-im501 single</p><div class="pprice">1,985 <small>ج.م</small></div></article>
+<h3>مايك</h3><p class="pmodel" dir="ltr">Mic sub wireless rechargable zqs-im501 single</p><div class="pprice">1,980 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/16052bab3f.jpg" loading="lazy" alt="مايك"></div>
-<h3>مايك</h3><p class="pmodel" dir="ltr">Mic wireless uhf for head</p><div class="pprice">1,490 <small>ج.م</small></div></article>
+<h3>مايك</h3><p class="pmodel" dir="ltr">Mic wireless uhf for head</p><div class="pprice">1,485 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7d7076e873.jpg" loading="lazy" alt="سبيكر"></div>
 <h3>سبيكر</h3><p class="pmodel" dir="ltr">Speaker bluetooth bdt 1348</p><div class="pprice">140 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/95e94ee00d.jpg" loading="lazy" alt="سبيكر Crash"></div>
@@ -1698,49 +1705,49 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/dc3ef749b0.jpg" loading="lazy" alt="سبيكر"></div>
 <h3>سبيكر</h3><p class="pmodel" dir="ltr">Speaker bluetooth zero zr242s</p><div class="pprice">245 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4c7a7daaa1.jpg" loading="lazy" alt="سبيكر"></div>
-<h3>سبيكر</h3><p class="pmodel" dir="ltr">Speaker bluetooth zero zr280s</p><div class="pprice">390 <small>ج.م</small></div></article>
+<h3>سبيكر</h3><p class="pmodel" dir="ltr">Speaker bluetooth zero zr280s</p><div class="pprice">385 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/8a113fd75b.jpg" loading="lazy" alt="سبيكر"></div>
 <h3>سبيكر</h3><p class="pmodel" dir="ltr">Speaker Bluetooth zero zr590s</p><div class="pprice">580 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2652cc9e69.jpg" loading="lazy" alt="صب ووفر"></div>
 <h3>صب ووفر</h3><p class="pmodel" dir="ltr">Subwoofer 10 admin 13000</p><div class="pprice">4,510 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/114137c273.jpg" loading="lazy" alt="صب ووفر 10 بوصة"></div>
-<h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch tiger 11500</p><div class="pprice">6,605 <small>ج.م</small></div></article>
+<h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch tiger 11500</p><div class="pprice">6,600 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2a08e985b0.jpg" loading="lazy" alt="صب ووفر 10 بوصة"></div>
-<h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch tiger 11600</p><div class="pprice">6,605 <small>ج.م</small></div></article>
+<h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch tiger 11600</p><div class="pprice">6,600 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d12d42bd97.jpg" loading="lazy" alt="صب ووفر 10 بوصة"></div>
 <h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch Tiger 11700</p><div class="pprice">5,445 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/db7356e7dc.jpg" loading="lazy" alt="صب ووفر 10 بوصة"></div>
-<h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch tiger 11900</p><div class="pprice">6,605 <small>ج.م</small></div></article>
+<h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch tiger 11900</p><div class="pprice">6,600 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/83ba0987a9.jpg" loading="lazy" alt="صب ووفر 10 بوصة"></div>
 <h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch tiger 8500</p><div class="pprice">4,565 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c23d900495.jpg" loading="lazy" alt="صب ووفر 10 بوصة"></div>
 <h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch tiger 9000</p><div class="pprice">4,675 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c78b2f81b1.jpg" loading="lazy" alt="صب ووفر 10 بوصة"></div>
-<h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch zero 10300</p><div class="pprice">3,195 <small>ج.م</small></div></article>
+<h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch zero 10300</p><div class="pprice">3,190 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/eca4d8403c.jpg" loading="lazy" alt="صب ووفر 10 بوصة"></div>
 <h3>صب ووفر 10 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 10inch zero 10400</p><div class="pprice">4,290 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e36eac491a.jpg" loading="lazy" alt="صب ووفر"></div>
-<h3>صب ووفر</h3><p class="pmodel" dir="ltr">Subwoofer 2.1 ZR3020</p><div class="pprice">1,930 <small>ج.م</small></div></article>
+<h3>صب ووفر</h3><p class="pmodel" dir="ltr">Subwoofer 2.1 ZR3020</p><div class="pprice">1,925 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/803711e4dd.jpg" loading="lazy" alt="صب ووفر"></div>
 <h3>صب ووفر</h3><p class="pmodel" dir="ltr">Subwoofer 2*1 normal without usb</p><div class="pprice">235 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/66a0f77329.jpg" loading="lazy" alt="صب ووفر Crash"></div>
-<h3>صب ووفر Crash</h3><p class="pmodel" dir="ltr">Subwoofer 3*1 crash 70000</p><div class="pprice">3,085 <small>ج.م</small></div></article>
+<h3>صب ووفر Crash</h3><p class="pmodel" dir="ltr">Subwoofer 3*1 crash 70000</p><div class="pprice">3,080 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d33b9ccfaa.jpg" loading="lazy" alt="صب ووفر 4 بوصة"></div>
 <h3>صب ووفر 4 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 4inch tiger 3100 2pc</p><div class="pprice">950 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7a8164f904.jpg" loading="lazy" alt="صب ووفر 4 بوصة"></div>
-<h3>صب ووفر 4 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 4inch tiger 3150 single</p><div class="pprice">775 <small>ج.م</small></div></article>
+<h3>صب ووفر 4 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 4inch tiger 3150 single</p><div class="pprice">770 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/5626f82c33.jpg" loading="lazy" alt="صب ووفر 4 بوصة"></div>
 <h3>صب ووفر 4 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 4inch twins single</p><div class="pprice">635 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2c6d79a75c.jpg" loading="lazy" alt="صب ووفر 4 بوصة"></div>
 <h3>صب ووفر 4 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 4inch twins/galaxy 2pc</p><div class="pprice">855 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/6159938ddb.jpg" loading="lazy" alt="صب ووفر 4 بوصة"></div>
-<h3>صب ووفر 4 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 4inch zero double single 4900</p><div class="pprice">885 <small>ج.م</small></div></article>
+<h3>صب ووفر 4 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 4inch zero double single 4900</p><div class="pprice">880 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/500d84618b.jpg" loading="lazy" alt="صب ووفر 4 بوصة"></div>
 <h3>صب ووفر 4 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 4inch zero single</p><div class="pprice">690 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/6268314778.jpg" loading="lazy" alt="صب ووفر Genius 5 بوصة"></div>
 <h3>صب ووفر Genius 5 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 5inch goldy/genius v501 big body</p><div class="pprice">1,045 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1ff5136615.jpg" loading="lazy" alt="صب ووفر 5 بوصة"></div>
-<h3>صب ووفر 5 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 5inch zero single 5420s 5400s</p><div class="pprice">885 <small>ج.م</small></div></article>
+<h3>صب ووفر 5 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 5inch zero single 5420s 5400s</p><div class="pprice">880 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/a1f3ac9eef.jpg" loading="lazy" alt="صب ووفر 5 بوصة"></div>
 <h3>صب ووفر 5 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 5inch zero zr5050 5040 single</p><div class="pprice">800 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ddc76936ef.jpg" loading="lazy" alt="صب ووفر 5 بوصة"></div>
@@ -1756,21 +1763,21 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/1acdd23b0c.jpg" loading="lazy" alt="صب ووفر 6 بوصة"></div>
 <h3>صب ووفر 6 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 6inch zero 6700s double</p><div class="pprice">1,695 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9f956e5790.jpg" loading="lazy" alt="صب ووفر 6 بوصة"></div>
-<h3>صب ووفر 6 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 6inch zero 6880 6860 box8</p><div class="pprice">1,985 <small>ج.م</small></div></article>
+<h3>صب ووفر 6 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 6inch zero 6880 6860 box8</p><div class="pprice">1,980 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c50a303684.jpg" loading="lazy" alt="صب ووفر 6 بوصة"></div>
-<h3>صب ووفر 6 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 6inch zero zr6600</p><div class="pprice">1,765 <small>ج.م</small></div></article>
+<h3>صب ووفر 6 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 6inch zero zr6600</p><div class="pprice">1,760 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e30f56e50d.jpg" loading="lazy" alt="صب ووفر 6 بوصة"></div>
 <h3>صب ووفر 6 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 6inch zero zr6820 6800 box7</p><div class="pprice">1,735 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/695c44d35d.jpg" loading="lazy" alt="صب ووفر 7 بوصة"></div>
-<h3>صب ووفر 7 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 7inch gx big bdy</p><div class="pprice">1,710 <small>ج.م</small></div></article>
+<h3>صب ووفر 7 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 7inch gx big bdy</p><div class="pprice">1,705 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/3cb116ead4.jpg" loading="lazy" alt="صب ووفر Gamma 8 بوصة"></div>
-<h3>صب ووفر Gamma 8 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 8inch gamma gt9400 body 10</p><div class="pprice">4,075 <small>ج.م</small></div></article>
+<h3>صب ووفر Gamma 8 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 8inch gamma gt9400 body 10</p><div class="pprice">4,070 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d1def9ceb9.jpg" loading="lazy" alt="صب ووفر 8 بوصة"></div>
 <h3>صب ووفر 8 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 8inch hdmax 8888</p><div class="pprice">2,145 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ea4f198831.jpg" loading="lazy" alt="صب ووفر"></div>
 <h3>صب ووفر</h3><p class="pmodel" dir="ltr">Subwoofer bazooka zero zr5</p><div class="pprice">480 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b6006672f8.jpg" loading="lazy" alt="صب ووفر Crash"></div>
-<h3>صب ووفر Crash</h3><p class="pmodel" dir="ltr">Subwoofer crash 2*1 20000</p><div class="pprice">1,655 <small>ج.م</small></div></article>
+<h3>صب ووفر Crash</h3><p class="pmodel" dir="ltr">Subwoofer crash 2*1 20000</p><div class="pprice">1,650 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/5bd3d88be8.jpg" loading="lazy" alt="صب ووفر"></div>
 <h3>صب ووفر</h3><p class="pmodel" dir="ltr">Subwoofer Radio GOLON 607</p><div class="pprice">345 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2e44808166.jpg" loading="lazy" alt="صب ووفر 10 بوصة"></div>
@@ -1784,9 +1791,9 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/4448fb66c3.jpg" loading="lazy" alt="صب ووفر 8 بوصة"></div>
 <h3>صب ووفر 8 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer rechargable 8inch tiger double party 8200 +mic wireless</p><div class="pprice">5,500 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c00ceefab7.jpg" loading="lazy" alt="صب ووفر 8 بوصة"></div>
-<h3>صب ووفر 8 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer rechargable 8inch tiger party 8300 with mic wireless</p><div class="pprice">5,670 <small>ج.م</small></div></article>
+<h3>صب ووفر 8 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer rechargable 8inch tiger party 8300 with mic wireless</p><div class="pprice">5,665 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ec7c67c98b.jpg" loading="lazy" alt="صب ووفر 8 بوصة"></div>
-<h3>صب ووفر 8 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer rechargable 8inch zero party zr801s with mic wireless</p><div class="pprice">3,305 <small>ج.م</small></div></article>
+<h3>صب ووفر 8 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer rechargable 8inch zero party zr801s with mic wireless</p><div class="pprice">3,300 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4aff0e445e.jpg" loading="lazy" alt="صب ووفر"></div>
 <h3>صب ووفر</h3><p class="pmodel" dir="ltr">Subwoofer remote</p><div class="pprice">25 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c260"><div class="wrap">
 <div class="pcat"><h2>سبيكرات وهيدفونات ومايكات</h2><span class="line"></span><span class="cnt">27 منتج</span></div>
@@ -1819,7 +1826,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/9e930026c9.jpg" loading="lazy" alt="مايك Wowy"></div>
 <h3>مايك Wowy</h3><p class="pmodel" dir="ltr">Mic wireless wowy</p><div class="pprice">910 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ea733f5361.jpg" loading="lazy" alt="مايك"></div>
-<h3>مايك</h3><p class="pmodel" dir="ltr">Mic zingyou zyca1 bm800</p><div class="pprice">885 <small>ج.م</small></div></article>
+<h3>مايك</h3><p class="pmodel" dir="ltr">Mic zingyou zyca1 bm800</p><div class="pprice">880 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/6252bacb78.jpg" loading="lazy" alt="سبيكر"></div>
 <h3>سبيكر</h3><p class="pmodel" dir="ltr">Speaker a18s</p><div class="pprice">440 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2df6dc92eb.jpg" loading="lazy" alt="سبيكر Crash"></div>
@@ -1848,7 +1855,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <div class="pgrid"><article class="pcard"><div class="pimg"><img src="img2/9b93fcedef.jpg" loading="lazy" alt="شنطة"></div>
 <h3>شنطة</h3><p class="pmodel" dir="ltr">bag 100pc fconnector</p><div class="pprice">120 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b7ef0fd0d2.jpg" loading="lazy" alt="شاحن بطارية"></div>
-<h3>شاحن بطارية</h3><p class="pmodel" dir="ltr">Battery charger 18650</p><div class="pprice">60 <small>ج.م</small></div></article>
+<h3>شاحن بطارية</h3><p class="pmodel" dir="ltr">Battery charger 18650</p><div class="pprice">55 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/7c3911f33f.jpg" loading="lazy" alt="شاحن بطارية"></div>
 <h3>شاحن بطارية</h3><p class="pmodel" dir="ltr">Battery charger mp908</p><div class="pprice">235 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c872ceface.jpg" loading="lazy" alt="بطارية"></div>
@@ -1878,7 +1885,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/5254d2282c.jpg" loading="lazy" alt="حامل"></div>
 <h3>حامل</h3><p class="pmodel" dir="ltr">holder big 32-80 egyptian caira</p><div class="pprice">330 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f43757404a.jpg" loading="lazy" alt="حامل"></div>
-<h3>حامل</h3><p class="pmodel" dir="ltr">Holder medium 26-63 egyptian 4man</p><div class="pprice">115 <small>ج.م</small></div></article>
+<h3>حامل</h3><p class="pmodel" dir="ltr">Holder medium 26-63 egyptian 4man</p><div class="pprice">110 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/5eab03ab16.jpg" loading="lazy" alt="حامل"></div>
 <h3>حامل</h3><p class="pmodel" dir="ltr">Holder movable p4 32-60</p><div class="pprice">660 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/31a3209ef3.jpg" loading="lazy" alt="حامل"></div>
@@ -1910,13 +1917,13 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/1a551f85e7.jpg" loading="lazy" alt="ريموت"></div>
 <h3>ريموت</h3><p class="pmodel" dir="ltr">remote tv smart</p><div class="pprice">155 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/3ce3db8fde.jpg" loading="lazy" alt="صب ووفر 4 بوصة"></div>
-<h3>صب ووفر 4 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 4inch zero 4800 body 5</p><div class="pprice">940 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c5341"><div class="wrap">
+<h3>صب ووفر 4 بوصة</h3><p class="pmodel" dir="ltr">Subwoofer 4inch zero 4800 body 5</p><div class="pprice">935 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c5341"><div class="wrap">
 <div class="pcat"><h2>اخرى</h2><span class="line"></span><span class="cnt">1 منتج</span></div>
 <div class="pgrid"><article class="pcard"><div class="pimg"><img src="img2/1c74f16fa6.jpg" loading="lazy" alt="جهاز ألعاب"></div>
-<h3>جهاز ألعاب</h3><p class="pmodel" dir="ltr">Game console sub 400 in 1 with game pad</p><div class="pprice">445 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c247"><div class="wrap">
+<h3>جهاز ألعاب</h3><p class="pmodel" dir="ltr">Game console sub 400 in 1 with game pad</p><div class="pprice">440 <small>ج.م</small></div></article></div></div></section><section class="psec" id="c247"><div class="wrap">
 <div class="pcat"><h2>اكسسوارات الموبايل وسماعات بلوتوث</h2><span class="line"></span><span class="cnt">120 منتج</span></div>
 <div class="pgrid"><article class="pcard"><div class="pimg"><img src="img2/92da4c354f.jpg" loading="lazy" alt="كابل Remax"></div>
-<h3>كابل Remax</h3><p class="pmodel" dir="ltr">Cable audio 1*1 2m sausta remax</p><div class="pprice">60 <small>ج.م</small></div></article>
+<h3>كابل Remax</h3><p class="pmodel" dir="ltr">Cable audio 1*1 2m sausta remax</p><div class="pprice">55 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ca83d5e5b3.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">cable audio 1*1 3.5mm shield firstyou dk a002 xf36</p><div class="pprice">40 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/6b8ce9dc8c.jpg" loading="lazy" alt="كابل"></div>
@@ -1924,7 +1931,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/594a041f21.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Cable audio 1*typec</p><div class="pprice">85 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/25d91d3ea1.jpg" loading="lazy" alt="شاحن سيارة Joyroom"></div>
-<h3>شاحن سيارة Joyroom</h3><p class="pmodel" dir="ltr">Car charger micro 15w dual ports joyroom lqp2012</p><div class="pprice">115 <small>ج.م</small></div></article>
+<h3>شاحن سيارة Joyroom</h3><p class="pmodel" dir="ltr">Car charger micro 15w dual ports joyroom lqp2012</p><div class="pprice">110 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/95cb73be3c.jpg" loading="lazy" alt="شاحن سيارة Start"></div>
 <h3>شاحن سيارة Start</h3><p class="pmodel" dir="ltr">car charger micro 3a dual ports start st177</p><div class="pprice">150 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1a551f85e7.jpg" loading="lazy" alt="شاحن سيارة Start"></div>
@@ -1934,13 +1941,13 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/fbe4345d53.jpg" loading="lazy" alt="سماعة أذن"></div>
 <h3>سماعة أذن</h3><p class="pmodel" dir="ltr">Earphone blue d46</p><div class="pprice">45 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/9ee77eaef4.jpg" loading="lazy" alt="سماعة أذن"></div>
-<h3>سماعة أذن</h3><p class="pmodel" dir="ltr">Earphone gx original</p><div class="pprice">115 <small>ج.م</small></div></article>
+<h3>سماعة أذن</h3><p class="pmodel" dir="ltr">Earphone gx original</p><div class="pprice">110 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/08ab27549a.jpg" loading="lazy" alt="سماعة أذن Remax"></div>
 <h3>سماعة أذن Remax</h3><p class="pmodel" dir="ltr">Earphone remax original</p><div class="pprice">85 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f3c9806226.jpg" loading="lazy" alt="سماعة أذن"></div>
 <h3>سماعة أذن</h3><p class="pmodel" dir="ltr">Earphone s002 u19 white cartoon</p><div class="pprice">30 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1f27fd4141.jpg" loading="lazy" alt="سماعة أذن Joyroom"></div>
-<h3>سماعة أذن Joyroom</h3><p class="pmodel" dir="ltr">Earphone typec joyroom ec05</p><div class="pprice">115 <small>ج.م</small></div></article>
+<h3>سماعة أذن Joyroom</h3><p class="pmodel" dir="ltr">Earphone typec joyroom ec05</p><div class="pprice">110 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/ab72a996ec.jpg" loading="lazy" alt="سماعة أذن"></div>
 <h3>سماعة أذن</h3><p class="pmodel" dir="ltr">Earphone yison newww</p><div class="pprice">25 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/81fa80d72f.jpg" loading="lazy" alt="سماعة أذن"></div>
@@ -1948,9 +1955,9 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/8c16a8318e.jpg" loading="lazy" alt="سماعة أذن"></div>
 <h3>سماعة أذن</h3><p class="pmodel" dir="ltr">Earpod corn eb021</p><div class="pprice">820 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4cd4129209.jpg" loading="lazy" alt="سماعة أذن"></div>
-<h3>سماعة أذن</h3><p class="pmodel" dir="ltr">Earpod one piece eaeldom bh108</p><div class="pprice">500 <small>ج.م</small></div></article>
+<h3>سماعة أذن</h3><p class="pmodel" dir="ltr">Earpod one piece eaeldom bh108</p><div class="pprice">495 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4b0cb7ffa9.jpg" loading="lazy" alt="سماعة أذن"></div>
-<h3>سماعة أذن</h3><p class="pmodel" dir="ltr">Earpod pro2 4mics</p><div class="pprice">445 <small>ج.م</small></div></article>
+<h3>سماعة أذن</h3><p class="pmodel" dir="ltr">Earpod pro2 4mics</p><div class="pprice">440 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e940a6c05b.jpg" loading="lazy" alt="سماعة أذن"></div>
 <h3>سماعة أذن</h3><p class="pmodel" dir="ltr">Earpod pro3</p><div class="pprice">305 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/2eb581b5e0.jpg" loading="lazy" alt="سماعة أذن Wowy"></div>
@@ -1964,7 +1971,7 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/b24d5fdecf.jpg" loading="lazy" alt="هيدفون"></div>
 <h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone bluetooth bingo b18 style</p><div class="pprice">290 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/a2e050885f.jpg" loading="lazy" alt="هيدفون"></div>
-<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone bluetooth jbl 2961</p><div class="pprice">390 <small>ج.م</small></div></article>
+<h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone bluetooth jbl 2961</p><div class="pprice">385 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/d7a78b5f18.jpg" loading="lazy" alt="هيدفون"></div>
 <h3>هيدفون</h3><p class="pmodel" dir="ltr">Headphone bluetooth jbl 510</p><div class="pprice">375 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/a29c52beb3.jpg" loading="lazy" alt="هيدفون SONY"></div>
@@ -2012,15 +2019,15 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/2831d17307.jpg" loading="lazy" alt="ساعة ذكية Wowy"></div>
 <h3>ساعة ذكية Wowy</h3><p class="pmodel" dir="ltr">MA smart watch wowy 009</p><div class="pprice">965 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/a2ac3cbee9.jpg" loading="lazy" alt="ساعة ذكية Wowy"></div>
-<h3>ساعة ذكية Wowy</h3><p class="pmodel" dir="ltr">MA smart watch wowy core d9</p><div class="pprice">1,435 <small>ج.م</small></div></article>
+<h3>ساعة ذكية Wowy</h3><p class="pmodel" dir="ltr">MA smart watch wowy core d9</p><div class="pprice">1,430 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/832f54b6aa.jpg" loading="lazy" alt="ساعة ذكية Wowy"></div>
-<h3>ساعة ذكية Wowy</h3><p class="pmodel" dir="ltr">MA smart watch wowy dream</p><div class="pprice">885 <small>ج.م</small></div></article>
+<h3>ساعة ذكية Wowy</h3><p class="pmodel" dir="ltr">MA smart watch wowy dream</p><div class="pprice">880 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e5b1f9e6d6.jpg" loading="lazy" alt="ساعة ذكية Wowy"></div>
 <h3>ساعة ذكية Wowy</h3><p class="pmodel" dir="ltr">MA smart watch wowy xp900</p><div class="pprice">1,020 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/e05a2b5235.jpg" loading="lazy" alt="قلم"></div>
 <h3>قلم</h3><p class="pmodel" dir="ltr">Ma touch pen</p><div class="pprice">310 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c67196c615.jpg" loading="lazy" alt="كابل"></div>
-<h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable iphone lighting 1m</p><div class="pprice">60 <small>ج.م</small></div></article>
+<h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable iphone lighting 1m</p><div class="pprice">55 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/05ee4cb4ff.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">mOBILE CABLE 3*1 SOSTA KISONLI 100W ORIGINAL ss01</p><div class="pprice">275 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/16b678cc1f.jpg" loading="lazy" alt="كابل Start"></div>
@@ -2048,13 +2055,13 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/ad7b604c48.jpg" loading="lazy" alt="كابل Start"></div>
 <h3>كابل Start</h3><p class="pmodel" dir="ltr">Mobile cable typec 25w start st377 shield</p><div class="pprice">80 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/239ef774f1.jpg" loading="lazy" alt="كابل Ldnio"></div>
-<h3>كابل Ldnio</h3><p class="pmodel" dir="ltr">Mobile cable typec 6a ldnio ld30</p><div class="pprice">60 <small>ج.م</small></div></article>
+<h3>كابل Ldnio</h3><p class="pmodel" dir="ltr">Mobile cable typec 6a ldnio ld30</p><div class="pprice">55 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/53ae265112.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable typec a7</p><div class="pprice">65 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/455f038954.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable typec eloroby e12</p><div class="pprice">45 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/0228aaffb9.jpg" loading="lazy" alt="كابل"></div>
-<h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable typec fast charge redington</p><div class="pprice">60 <small>ج.م</small></div></article>
+<h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable typec fast charge redington</p><div class="pprice">55 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/674ff3512d.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable typec fast original stock real 1.5</p><div class="pprice">135 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/84ffaea47b.jpg" loading="lazy" alt="كابل"></div>
@@ -2092,19 +2099,19 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/6c29d43aca.jpg" loading="lazy" alt="كابل"></div>
 <h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable usba to iphone fastcharge 100w 3a 1m wh ar06 nylon</p><div class="pprice">70 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1bf0c2d787.jpg" loading="lazy" alt="كابل"></div>
-<h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable usba to micro fastcharge 100w 3a 1m wh ar06 nylon</p><div class="pprice">60 <small>ج.م</small></div></article>
+<h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable usba to micro fastcharge 100w 3a 1m wh ar06 nylon</p><div class="pprice">55 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/959240c127.jpg" loading="lazy" alt="كابل"></div>
-<h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable usba to typec fast 5a 1m uam uc19t braided shield</p><div class="pprice">60 <small>ج.م</small></div></article>
+<h3>كابل</h3><p class="pmodel" dir="ltr">Mobile cable usba to typec fast 5a 1m uam uc19t braided shield</p><div class="pprice">55 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1a551f85e7.jpg" loading="lazy" alt="شاحن Start"></div>
-<h3>شاحن Start</h3><p class="pmodel" dir="ltr">Mobile charger 2500W start st41</p><div class="pprice">775 <small>ج.م</small></div></article>
+<h3>شاحن Start</h3><p class="pmodel" dir="ltr">Mobile charger 2500W start st41</p><div class="pprice">770 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/b377087ae9.jpg" loading="lazy" alt="شاحن"></div>
-<h3>شاحن</h3><p class="pmodel" dir="ltr">Mobile charger eloroby n70</p><div class="pprice">60 <small>ج.م</small></div></article>
+<h3>شاحن</h3><p class="pmodel" dir="ltr">Mobile charger eloroby n70</p><div class="pprice">55 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1a551f85e7.jpg" loading="lazy" alt="شاحن"></div>
 <h3>شاحن</h3><p class="pmodel" dir="ltr">Mobile charger eloroby sa150</p><div class="pprice">135 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4de90a56ff.jpg" loading="lazy" alt="شاحن Samsung"></div>
 <h3>شاحن Samsung</h3><p class="pmodel" dir="ltr">Mobile charger head pd usbc 25w samsung</p><div class="pprice">135 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/4f525df58a.jpg" loading="lazy" alt="شاحن"></div>
-<h3>شاحن</h3><p class="pmodel" dir="ltr">Mobile charger head typec wow 2.4a</p><div class="pprice">115 <small>ج.م</small></div></article>
+<h3>شاحن</h3><p class="pmodel" dir="ltr">Mobile charger head typec wow 2.4a</p><div class="pprice">110 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1a551f85e7.jpg" loading="lazy" alt="شاحن"></div>
 <h3>شاحن</h3><p class="pmodel" dir="ltr">Mobile charger micro 2usb elmalek ek04</p><div class="pprice">40 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/fa8fe497bc.jpg" loading="lazy" alt="شاحن Start"></div>
@@ -2118,15 +2125,15 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <article class="pcard"><div class="pimg"><img src="img2/4be6250356.jpg" loading="lazy" alt="شاحن Start"></div>
 <h3>شاحن Start</h3><p class="pmodel" dir="ltr">Mobile charger micro start st34e</p><div class="pprice">150 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/c98a41fa83.jpg" loading="lazy" alt="شاحن"></div>
-<h3>شاحن</h3><p class="pmodel" dir="ltr">Mobile charger micro yeyroom ul-011</p><div class="pprice">60 <small>ج.م</small></div></article>
+<h3>شاحن</h3><p class="pmodel" dir="ltr">Mobile charger micro yeyroom ul-011</p><div class="pprice">55 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/bf2cfbf626.jpg" loading="lazy" alt="شاحن"></div>
 <h3>شاحن</h3><p class="pmodel" dir="ltr">mobile charger mo x8 2.1</p><div class="pprice">70 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/f0e957c7d3.jpg" loading="lazy" alt="شاحن Oppo"></div>
 <h3>شاحن Oppo</h3><p class="pmodel" dir="ltr">Mobile charger typec 65w realme oppo</p><div class="pprice">150 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/6bc81e6743.jpg" loading="lazy" alt="شاحن"></div>
-<h3>شاحن</h3><p class="pmodel" dir="ltr">Mobile charger typec 67w mi MDY12Es original warranty</p><div class="pprice">390 <small>ج.م</small></div></article>
+<h3>شاحن</h3><p class="pmodel" dir="ltr">Mobile charger typec 67w mi MDY12Es original warranty</p><div class="pprice">385 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/1226deeffd.jpg" loading="lazy" alt="شاحن Start"></div>
-<h3>شاحن Start</h3><p class="pmodel" dir="ltr">Mobile charger typec 80w iq pd qc start st321</p><div class="pprice">390 <small>ج.م</small></div></article>
+<h3>شاحن Start</h3><p class="pmodel" dir="ltr">Mobile charger typec 80w iq pd qc start st321</p><div class="pprice">385 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/30a0cc0426.jpg" loading="lazy" alt="شاحن Ldnio"></div>
 <h3>شاحن Ldnio</h3><p class="pmodel" dir="ltr">Mobile charger typec ldnio 25w 1m</p><div class="pprice">50 <small>ج.م</small></div></article>
 <article class="pcard"><div class="pimg"><img src="img2/798960f147.jpg" loading="lazy" alt="شاحن Start"></div>

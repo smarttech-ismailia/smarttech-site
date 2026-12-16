@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:22:20",
+ "updated": "2026-12-16T22:24:54",
  "items": [
   {
    "sku": "227805",
@@ -8,7 +8,7 @@
    "ar": "لابتوب DELL 8 جيجا",
    "img": "img2/1275381b6c.jpg",
    "price_supplier": 13800.0,
-   "price_site": 15185,
+   "price_site": 15180,
    "in_stock": true,
    "ord": 0
   },
@@ -19,7 +19,7 @@
    "ar": "لابتوب DELL 8 جيجا",
    "img": "img2/f5782d00d9.jpg",
    "price_supplier": 12000.0,
-   "price_site": 13205,
+   "price_site": 13200,
    "in_stock": true,
    "ord": 1
   },
@@ -85,7 +85,7 @@
    "ar": "لابتوب HP 8 جيجا",
    "img": "img2/9f0f8a7bae.jpg",
    "price_supplier": 14500.0,
-   "price_site": 15955,
+   "price_site": 15950,
    "in_stock": true,
    "ord": 7
   },
@@ -96,7 +96,7 @@
    "ar": "لابتوب HP 8 جيجا 15.6 بوصة",
    "img": "img2/3d4795ae4d.jpg",
    "price_supplier": 13750.0,
-   "price_site": 15130,
+   "price_site": 15125,
    "in_stock": true,
    "ord": 8
   },
@@ -107,7 +107,7 @@
    "ar": "لابتوب Lenovo",
    "img": "img2/352865515c.jpg",
    "price_supplier": 12000.0,
-   "price_site": 13205,
+   "price_site": 13200,
    "in_stock": true,
    "ord": 9
   },
@@ -140,7 +140,7 @@
    "ar": "رام 4 جيجا",
    "img": "img2/80c71c5835.jpg",
    "price_supplier": 450.0,
-   "price_site": 500,
+   "price_site": 495,
    "in_stock": true,
    "ord": 12
   },
@@ -173,7 +173,7 @@
    "ar": "رام 4 جيجا",
    "img": "img2/9e2248cc8b.jpg",
    "price_supplier": 450.0,
-   "price_site": 500,
+   "price_site": 495,
    "in_stock": true,
    "ord": 15
   },
@@ -800,7 +800,7 @@
    "ar": "مشترك كهرباء",
    "img": "img2/716a6c7bf8.jpg",
    "price_supplier": 100.0,
-   "price_site": 115,
+   "price_site": 110,
    "in_stock": true,
    "ord": 56
   },
@@ -1075,7 +1075,7 @@
    "ar": "يو اس بي",
    "img": "img2/cf26d12621.jpg",
    "price_supplier": 200.0,
-   "price_site": 225,
+   "price_site": 220,
    "in_stock": true,
    "ord": 81
   },
@@ -1196,7 +1196,7 @@
    "ar": "درج كاشير",
    "img": "img2/9a139effa6.jpg",
    "price_supplier": 1750.0,
-   "price_site": 1930,
+   "price_site": 1925,
    "in_stock": true,
    "ord": 2
   },
@@ -1284,7 +1284,7 @@
    "ar": "طابعة Xprinter",
    "img": "img2/52462747f8.jpg",
    "price_supplier": 2600.0,
-   "price_site": 2865,
+   "price_site": 2860,
    "in_stock": true,
    "ord": 10
   },
@@ -1317,7 +1317,7 @@
    "ar": "طابعة Xprinter",
    "img": "img2/7d59e8d95b.jpg",
    "price_supplier": 1700.0,
-   "price_site": 1875,
+   "price_site": 1870,
    "in_stock": true,
    "ord": 13
   },
@@ -1350,7 +1350,7 @@
    "ar": "طابعة Xprinter",
    "img": "img2/b10453fd84.jpg",
    "price_supplier": 3100.0,
-   "price_site": 3415,
+   "price_site": 3410,
    "in_stock": true,
    "ord": 16
   },
@@ -1372,7 +1372,7 @@
    "ar": "سكانر",
    "img": "img2/c03c145ea1.jpg",
    "price_supplier": 2600.0,
-   "price_site": 2865,
+   "price_site": 2860,
    "in_stock": true,
    "ord": 18
   },
@@ -1537,7 +1537,7 @@
    "ar": "اكسس بوينت Tplink",
    "img": "img2/9e07b003b7.jpg",
    "price_supplier": 1450.0,
-   "price_site": 1600,
+   "price_site": 1595,
    "in_stock": true,
    "ord": 5
   },
@@ -1790,7 +1790,7 @@
    "ar": "سويتش Hikvision",
    "img": "img2/bc6b8258e1.jpg",
    "price_supplier": 1450.0,
-   "price_site": 1600,
+   "price_site": 1595,
    "in_stock": true,
    "ord": 28
   },
@@ -1812,7 +1812,7 @@
    "ar": "سويتش Tplink",
    "img": "img2/e2e13d58be.jpg",
    "price_supplier": 450.0,
-   "price_site": 500,
+   "price_site": 495,
    "in_stock": true,
    "ord": 30
   },
@@ -1955,7 +1955,7 @@
    "ar": "مايك Altec",
    "img": "img2/116f547b18.jpg",
    "price_supplier": 750.0,
-   "price_site": 830,
+   "price_site": 825,
    "in_stock": true,
    "ord": 8
   },
@@ -2054,7 +2054,7 @@
    "ar": "ماوس جيمنج Redragon 42 جيجا",
    "img": "img2/da3d0d259f.jpg",
    "price_supplier": 850.0,
-   "price_site": 940,
+   "price_site": 935,
    "in_stock": true,
    "ord": 17
   },
@@ -2120,7 +2120,7 @@
    "ar": "هيدفون",
    "img": "img2/6a7cd40cf9.jpg",
    "price_supplier": 800.0,
-   "price_site": 885,
+   "price_site": 880,
    "in_stock": true,
    "ord": 23
   },
@@ -2186,7 +2186,7 @@
    "ar": "هيدفون",
    "img": "img2/0d6f810706.jpg",
    "price_supplier": 750.0,
-   "price_site": 830,
+   "price_site": 825,
    "in_stock": true,
    "ord": 29
   },
@@ -2208,7 +2208,7 @@
    "ar": "هيدفون",
    "img": "img2/5c741a0b6d.jpg",
    "price_supplier": 700.0,
-   "price_site": 775,
+   "price_site": 770,
    "in_stock": true,
    "ord": 31
   },
@@ -2340,7 +2340,7 @@
    "ar": "هيدفون",
    "img": "img2/bd9df7b87b.jpg",
    "price_supplier": 900.0,
-   "price_site": 995,
+   "price_site": 990,
    "in_stock": true,
    "ord": 43
   },
@@ -2351,7 +2351,7 @@
    "ar": "هيدفون",
    "img": "img2/71b130f770.jpg",
    "price_supplier": 1500.0,
-   "price_site": 1655,
+   "price_site": 1650,
    "in_stock": true,
    "ord": 44
   },
@@ -2395,7 +2395,7 @@
    "ar": "هيدفون",
    "img": "img2/8a92e8a82a.jpg",
    "price_supplier": 750.0,
-   "price_site": 830,
+   "price_site": 825,
    "in_stock": true,
    "ord": 48
   },
@@ -2417,7 +2417,7 @@
    "ar": "هيدفون",
    "img": "img2/f124915035.jpg",
    "price_supplier": 1500.0,
-   "price_site": 1655,
+   "price_site": 1650,
    "in_stock": true,
    "ord": 50
   },
@@ -2439,7 +2439,7 @@
    "ar": "يو اس بي",
    "img": "img2/1348c09c3b.jpg",
    "price_supplier": 850.0,
-   "price_site": 940,
+   "price_site": 935,
    "in_stock": true,
    "ord": 52
   },
@@ -2538,7 +2538,7 @@
    "ar": "كيبورد",
    "img": "img2/1d8825efb2.jpg",
    "price_supplier": 650.0,
-   "price_site": 720,
+   "price_site": 715,
    "in_stock": true,
    "ord": 61
   },
@@ -2571,7 +2571,7 @@
    "ar": "كيبورد",
    "img": "img2/4650438e3b.jpg",
    "price_supplier": 800.0,
-   "price_site": 885,
+   "price_site": 880,
    "in_stock": true,
    "ord": 64
   },
@@ -2582,7 +2582,7 @@
    "ar": "كيبورد",
    "img": "img2/1e58dee3eb.jpg",
    "price_supplier": 850.0,
-   "price_site": 940,
+   "price_site": 935,
    "in_stock": true,
    "ord": 65
   },
@@ -2681,7 +2681,7 @@
    "ar": "أمبليفاير",
    "img": "img2/7e41f154d8.jpg",
    "price_supplier": 1650.0,
-   "price_site": 1820,
+   "price_site": 1815,
    "in_stock": true,
    "ord": 2
   },
@@ -2747,7 +2747,7 @@
    "ar": "مايك",
    "img": "img2/346d3f3685.jpg",
    "price_supplier": 1800.0,
-   "price_site": 1985,
+   "price_site": 1980,
    "in_stock": true,
    "ord": 8
   },
@@ -2758,7 +2758,7 @@
    "ar": "مايك",
    "img": "img2/16052bab3f.jpg",
    "price_supplier": 1350.0,
-   "price_site": 1490,
+   "price_site": 1485,
    "in_stock": true,
    "ord": 9
   },
@@ -2868,7 +2868,7 @@
    "ar": "سبيكر",
    "img": "img2/4c7a7daaa1.jpg",
    "price_supplier": 350.0,
-   "price_site": 390,
+   "price_site": 385,
    "in_stock": true,
    "ord": 19
   },
@@ -2901,7 +2901,7 @@
    "ar": "صب ووفر 10 بوصة",
    "img": "img2/114137c273.jpg",
    "price_supplier": 6000.0,
-   "price_site": 6605,
+   "price_site": 6600,
    "in_stock": true,
    "ord": 22
   },
@@ -2912,7 +2912,7 @@
    "ar": "صب ووفر 10 بوصة",
    "img": "img2/2a08e985b0.jpg",
    "price_supplier": 6000.0,
-   "price_site": 6605,
+   "price_site": 6600,
    "in_stock": true,
    "ord": 23
   },
@@ -2934,7 +2934,7 @@
    "ar": "صب ووفر 10 بوصة",
    "img": "img2/db7356e7dc.jpg",
    "price_supplier": 6000.0,
-   "price_site": 6605,
+   "price_site": 6600,
    "in_stock": true,
    "ord": 25
   },
@@ -2967,7 +2967,7 @@
    "ar": "صب ووفر 10 بوصة",
    "img": "img2/c78b2f81b1.jpg",
    "price_supplier": 2900.0,
-   "price_site": 3195,
+   "price_site": 3190,
    "in_stock": true,
    "ord": 28
   },
@@ -2989,7 +2989,7 @@
    "ar": "صب ووفر",
    "img": "img2/e36eac491a.jpg",
    "price_supplier": 1750.0,
-   "price_site": 1930,
+   "price_site": 1925,
    "in_stock": true,
    "ord": 30
   },
@@ -3011,7 +3011,7 @@
    "ar": "صب ووفر Crash",
    "img": "img2/66a0f77329.jpg",
    "price_supplier": 2800.0,
-   "price_site": 3085,
+   "price_site": 3080,
    "in_stock": true,
    "ord": 32
   },
@@ -3033,7 +3033,7 @@
    "ar": "صب ووفر 4 بوصة",
    "img": "img2/7a8164f904.jpg",
    "price_supplier": 700.0,
-   "price_site": 775,
+   "price_site": 770,
    "in_stock": true,
    "ord": 34
   },
@@ -3066,7 +3066,7 @@
    "ar": "صب ووفر 4 بوصة",
    "img": "img2/6159938ddb.jpg",
    "price_supplier": 800.0,
-   "price_site": 885,
+   "price_site": 880,
    "in_stock": true,
    "ord": 37
   },
@@ -3099,7 +3099,7 @@
    "ar": "صب ووفر 5 بوصة",
    "img": "img2/1ff5136615.jpg",
    "price_supplier": 800.0,
-   "price_site": 885,
+   "price_site": 880,
    "in_stock": true,
    "ord": 40
   },
@@ -3187,7 +3187,7 @@
    "ar": "صب ووفر 6 بوصة",
    "img": "img2/9f956e5790.jpg",
    "price_supplier": 1800.0,
-   "price_site": 1985,
+   "price_site": 1980,
    "in_stock": true,
    "ord": 48
   },
@@ -3198,7 +3198,7 @@
    "ar": "صب ووفر 6 بوصة",
    "img": "img2/c50a303684.jpg",
    "price_supplier": 1600.0,
-   "price_site": 1765,
+   "price_site": 1760,
    "in_stock": true,
    "ord": 49
   },
@@ -3220,7 +3220,7 @@
    "ar": "صب ووفر 7 بوصة",
    "img": "img2/695c44d35d.jpg",
    "price_supplier": 1550.0,
-   "price_site": 1710,
+   "price_site": 1705,
    "in_stock": true,
    "ord": 51
   },
@@ -3231,7 +3231,7 @@
    "ar": "صب ووفر Gamma 8 بوصة",
    "img": "img2/3cb116ead4.jpg",
    "price_supplier": 3700.0,
-   "price_site": 4075,
+   "price_site": 4070,
    "in_stock": true,
    "ord": 52
   },
@@ -3264,7 +3264,7 @@
    "ar": "صب ووفر Crash",
    "img": "img2/b6006672f8.jpg",
    "price_supplier": 1500.0,
-   "price_site": 1655,
+   "price_site": 1650,
    "in_stock": true,
    "ord": 55
   },
@@ -3341,7 +3341,7 @@
    "ar": "صب ووفر 8 بوصة",
    "img": "img2/c00ceefab7.jpg",
    "price_supplier": 5150.0,
-   "price_site": 5670,
+   "price_site": 5665,
    "in_stock": true,
    "ord": 62
   },
@@ -3352,7 +3352,7 @@
    "ar": "صب ووفر 8 بوصة",
    "img": "img2/ec7c67c98b.jpg",
    "price_supplier": 3000.0,
-   "price_site": 3305,
+   "price_site": 3300,
    "in_stock": true,
    "ord": 63
   },
@@ -3385,7 +3385,7 @@
    "ar": "شاحن بطارية",
    "img": "img2/b7ef0fd0d2.jpg",
    "price_supplier": 50.0,
-   "price_site": 60,
+   "price_site": 55,
    "in_stock": true,
    "ord": 1
   },
@@ -3550,7 +3550,7 @@
    "ar": "حامل",
    "img": "img2/f43757404a.jpg",
    "price_supplier": 100.0,
-   "price_site": 115,
+   "price_site": 110,
    "in_stock": true,
    "ord": 16
   },
@@ -3726,7 +3726,7 @@
    "ar": "صب ووفر 4 بوصة",
    "img": "img2/3ce3db8fde.jpg",
    "price_supplier": 850.0,
-   "price_site": 940,
+   "price_site": 935,
    "in_stock": true,
    "ord": 32
   },
@@ -3737,7 +3737,7 @@
    "ar": "كاست",
    "img": "img2/aa1840cd59.jpg",
    "price_supplier": 350.0,
-   "price_site": 390,
+   "price_site": 385,
    "in_stock": true,
    "ord": 0
   },
@@ -3770,7 +3770,7 @@
    "ar": "كابل",
    "img": "img2/90e8393f85.jpg",
    "price_supplier": 100.0,
-   "price_site": 115,
+   "price_site": 110,
    "in_stock": true,
    "ord": 3
   },
@@ -3836,7 +3836,7 @@
    "ar": "كابل",
    "img": "img2/3d8ac09547.jpg",
    "price_supplier": 100.0,
-   "price_site": 115,
+   "price_site": 110,
    "in_stock": true,
    "ord": 9
   },
@@ -4397,7 +4397,7 @@
    "ar": "سبليتر",
    "img": "img2/69d3cc11f5.jpg",
    "price_supplier": 800.0,
-   "price_site": 885,
+   "price_site": 880,
    "in_stock": true,
    "ord": 60
   },
@@ -4463,7 +4463,7 @@
    "ar": "سويتش",
    "img": "img2/4724f39b4f.jpg",
    "price_supplier": 350.0,
-   "price_site": 390,
+   "price_site": 385,
    "in_stock": true,
    "ord": 66
   },
@@ -5266,7 +5266,7 @@
    "ar": "كولر",
    "img": "img2/aede15108e.jpg",
    "price_supplier": 450.0,
-   "price_site": 500,
+   "price_site": 495,
    "in_stock": true,
    "ord": 8
   },
@@ -5398,7 +5398,7 @@
    "ar": "كابل",
    "img": "img2/b40d891f4f.jpg",
    "price_supplier": 1700.0,
-   "price_site": 1875,
+   "price_site": 1870,
    "in_stock": true,
    "ord": 20
   },
@@ -5409,7 +5409,7 @@
    "ar": "كابل",
    "img": "img2/cce2692769.jpg",
    "price_supplier": 1350.0,
-   "price_site": 1490,
+   "price_site": 1485,
    "in_stock": true,
    "ord": 21
   },
@@ -5475,7 +5475,7 @@
    "ar": "كابل",
    "img": "img2/2ce352e7af.jpg",
    "price_supplier": 1850.0,
-   "price_site": 2040,
+   "price_site": 2035,
    "in_stock": true,
    "ord": 27
   },
@@ -5761,7 +5761,7 @@
    "ar": "راك",
    "img": "img2/d011e3fd59.jpg",
    "price_supplier": 200.0,
-   "price_site": 225,
+   "price_site": 220,
    "in_stock": true,
    "ord": 53
   },
@@ -6102,7 +6102,7 @@
    "ar": "Case lenovo i5th6",
    "img": "img2/d0afb8f014.jpg",
    "price_supplier": 6750.0,
-   "price_site": 7430,
+   "price_site": 7425,
    "in_stock": true,
    "ord": 4
   },
@@ -6113,7 +6113,7 @@
    "ar": "Case lenovo think",
    "img": "img2/1a551f85e7.jpg",
    "price_supplier": 2850.0,
-   "price_site": 3140,
+   "price_site": 3135,
    "in_stock": true,
    "ord": 5
   },
@@ -6124,7 +6124,7 @@
    "ar": "Case lenovo think",
    "img": "img2/fd26834422.jpg",
    "price_supplier": 3650.0,
-   "price_site": 4020,
+   "price_site": 4015,
    "in_stock": true,
    "ord": 6
   },
@@ -6201,7 +6201,7 @@
    "ar": "رام 4 جيجا",
    "img": "img2/e321394c78.jpg",
    "price_supplier": 450.0,
-   "price_site": 500,
+   "price_site": 495,
    "in_stock": true,
    "ord": 13
   },
@@ -6245,7 +6245,7 @@
    "ar": "رام 8 جيجا",
    "img": "img2/0a54d134b7.jpg",
    "price_supplier": 3000.0,
-   "price_site": 3305,
+   "price_site": 3300,
    "in_stock": true,
    "ord": 17
   },
@@ -6256,7 +6256,7 @@
    "ar": "كابل Remax",
    "img": "img2/92da4c354f.jpg",
    "price_supplier": 50.0,
-   "price_site": 60,
+   "price_site": 55,
    "in_stock": true,
    "ord": 0
   },
@@ -6300,7 +6300,7 @@
    "ar": "شاحن سيارة Joyroom",
    "img": "img2/25d91d3ea1.jpg",
    "price_supplier": 100.0,
-   "price_site": 115,
+   "price_site": 110,
    "in_stock": true,
    "ord": 4
   },
@@ -6355,7 +6355,7 @@
    "ar": "سماعة أذن",
    "img": "img2/9ee77eaef4.jpg",
    "price_supplier": 100.0,
-   "price_site": 115,
+   "price_site": 110,
    "in_stock": true,
    "ord": 9
   },
@@ -6388,7 +6388,7 @@
    "ar": "سماعة أذن Joyroom",
    "img": "img2/1f27fd4141.jpg",
    "price_supplier": 100.0,
-   "price_site": 115,
+   "price_site": 110,
    "in_stock": true,
    "ord": 12
   },
@@ -6432,7 +6432,7 @@
    "ar": "سماعة أذن",
    "img": "img2/4cd4129209.jpg",
    "price_supplier": 450.0,
-   "price_site": 500,
+   "price_site": 495,
    "in_stock": true,
    "ord": 16
   },
@@ -6443,7 +6443,7 @@
    "ar": "سماعة أذن",
    "img": "img2/4b0cb7ffa9.jpg",
    "price_supplier": 400.0,
-   "price_site": 445,
+   "price_site": 440,
    "in_stock": true,
    "ord": 17
   },
@@ -6520,7 +6520,7 @@
    "ar": "هيدفون",
    "img": "img2/a2e050885f.jpg",
    "price_supplier": 350.0,
-   "price_site": 390,
+   "price_site": 385,
    "in_stock": true,
    "ord": 24
   },
@@ -6784,7 +6784,7 @@
    "ar": "ساعة ذكية Wowy",
    "img": "img2/a2ac3cbee9.jpg",
    "price_supplier": 1300.0,
-   "price_site": 1435,
+   "price_site": 1430,
    "in_stock": true,
    "ord": 48
   },
@@ -6795,7 +6795,7 @@
    "ar": "ساعة ذكية Wowy",
    "img": "img2/832f54b6aa.jpg",
    "price_supplier": 800.0,
-   "price_site": 885,
+   "price_site": 880,
    "in_stock": true,
    "ord": 49
   },
@@ -6828,7 +6828,7 @@
    "ar": "كابل",
    "img": "img2/c67196c615.jpg",
    "price_supplier": 50.0,
-   "price_site": 60,
+   "price_site": 55,
    "in_stock": true,
    "ord": 52
   },
@@ -6982,7 +6982,7 @@
    "ar": "كابل Ldnio",
    "img": "img2/239ef774f1.jpg",
    "price_supplier": 50.0,
-   "price_site": 60,
+   "price_site": 55,
    "in_stock": true,
    "ord": 66
   },
@@ -7015,7 +7015,7 @@
    "ar": "كابل",
    "img": "img2/0228aaffb9.jpg",
    "price_supplier": 50.0,
-   "price_site": 60,
+   "price_site": 55,
    "in_stock": true,
    "ord": 69
   },
@@ -7224,7 +7224,7 @@
    "ar": "كابل",
    "img": "img2/1bf0c2d787.jpg",
    "price_supplier": 50.0,
-   "price_site": 60,
+   "price_site": 55,
    "in_stock": true,
    "ord": 88
   },
@@ -7235,7 +7235,7 @@
    "ar": "كابل",
    "img": "img2/959240c127.jpg",
    "price_supplier": 50.0,
-   "price_site": 60,
+   "price_site": 55,
    "in_stock": true,
    "ord": 89
   },
@@ -7246,7 +7246,7 @@
    "ar": "شاحن Start",
    "img": "img2/1a551f85e7.jpg",
    "price_supplier": 700.0,
-   "price_site": 775,
+   "price_site": 770,
    "in_stock": true,
    "ord": 90
   },
@@ -7257,7 +7257,7 @@
    "ar": "شاحن",
    "img": "img2/b377087ae9.jpg",
    "price_supplier": 50.0,
-   "price_site": 60,
+   "price_site": 55,
    "in_stock": true,
    "ord": 91
   },
@@ -7290,7 +7290,7 @@
    "ar": "شاحن",
    "img": "img2/4f525df58a.jpg",
    "price_supplier": 100.0,
-   "price_site": 115,
+   "price_site": 110,
    "in_stock": true,
    "ord": 94
   },
@@ -7367,7 +7367,7 @@
    "ar": "شاحن",
    "img": "img2/c98a41fa83.jpg",
    "price_supplier": 50.0,
-   "price_site": 60,
+   "price_site": 55,
    "in_stock": true,
    "ord": 101
   },
@@ -7400,7 +7400,7 @@
    "ar": "شاحن",
    "img": "img2/6bc81e6743.jpg",
    "price_supplier": 350.0,
-   "price_site": 390,
+   "price_site": 385,
    "in_stock": true,
    "ord": 104
   },
@@ -7411,7 +7411,7 @@
    "ar": "شاحن Start",
    "img": "img2/1226deeffd.jpg",
    "price_supplier": 350.0,
-   "price_site": 390,
+   "price_site": 385,
    "in_stock": true,
    "ord": 105
   },
@@ -7653,7 +7653,7 @@
    "ar": "كابل Blink",
    "img": "img2/ee75d6c1bf.jpg",
    "price_supplier": 1450.0,
-   "price_site": 1600,
+   "price_site": 1595,
    "in_stock": true,
    "ord": 7
   },
@@ -7752,7 +7752,7 @@
    "ar": "كابل",
    "img": "img2/b56ae9f853.jpg",
    "price_supplier": 800.0,
-   "price_site": 885,
+   "price_site": 880,
    "in_stock": true,
    "ord": 16
   },
@@ -7939,7 +7939,7 @@
    "ar": "كابل Hikvision",
    "img": "img2/9f2ea95a73.jpg",
    "price_supplier": 3250.0,
-   "price_site": 3580,
+   "price_site": 3575,
    "in_stock": true,
    "ord": 33
   },
@@ -8082,7 +8082,7 @@
    "ar": "كابل",
    "img": "img2/3620fbd206.jpg",
    "price_supplier": 100.0,
-   "price_site": 115,
+   "price_site": 110,
    "in_stock": true,
    "ord": 46
   },
@@ -8588,7 +8588,7 @@
    "ar": "كاميرا Hikvision 4 ميجا داخلية IP",
    "img": "img2/7d1af4650c.jpg",
    "price_supplier": 3250.0,
-   "price_site": 3580,
+   "price_site": 3575,
    "in_stock": true,
    "ord": 1
   },
@@ -8599,7 +8599,7 @@
    "ar": "كاميرا Hikvision 4 ميجا خارجية بمايك IP",
    "img": "img2/0cc00bae15.jpg",
    "price_supplier": 3000.0,
-   "price_site": 3305,
+   "price_site": 3300,
    "in_stock": true,
    "ord": 2
   },
@@ -8621,7 +8621,7 @@
    "ar": "كاميرا Hikvision 6 ميجا",
    "img": "img2/70bfbada14.jpg",
    "price_supplier": 3600.0,
-   "price_site": 3965,
+   "price_site": 3960,
    "in_stock": true,
    "ord": 4
   },
@@ -8753,7 +8753,7 @@
    "ar": "كاميرا Hikvision 5 ميجا خارجية بصوت اتجاهين",
    "img": "img2/f9c41711e4.jpg",
    "price_supplier": 1700.0,
-   "price_site": 1875,
+   "price_site": 1870,
    "in_stock": true,
    "ord": 16
   },
@@ -8775,7 +8775,7 @@
    "ar": "كاميرا Hikvision 8 ميجا خارجية",
    "img": "img2/959720608a.jpg",
    "price_supplier": 1750.0,
-   "price_site": 1930,
+   "price_site": 1925,
    "in_stock": true,
    "ord": 18
   },
@@ -8797,7 +8797,7 @@
    "ar": "كاميرا Imou 3 ميجا بطارية ولوح شمسي",
    "img": "img2/46c80560d0.jpg",
    "price_supplier": 3350.0,
-   "price_site": 3690,
+   "price_site": 3685,
    "in_stock": true,
    "ord": 20
   },
@@ -8830,7 +8830,7 @@
    "ar": "كاميرا Imou 5 ميجا",
    "img": "img2/7ded03bdf2.jpg",
    "price_supplier": 1750.0,
-   "price_site": 1930,
+   "price_site": 1925,
    "in_stock": true,
    "ord": 23
   },
@@ -8841,7 +8841,7 @@
    "ar": "كاميرا Imou 6 ميجا بعدستين",
    "img": "img2/8694546ab8.jpg",
    "price_supplier": 3700.0,
-   "price_site": 4075,
+   "price_site": 4070,
    "in_stock": true,
    "ord": 24
   },
@@ -8852,7 +8852,7 @@
    "ar": "كاميرا Imou 5 ميجا داخلية خارجية",
    "img": "img2/ee551ae2dc.jpg",
    "price_supplier": 1750.0,
-   "price_site": 1930,
+   "price_site": 1925,
    "in_stock": true,
    "ord": 25
   },
@@ -8863,7 +8863,7 @@
    "ar": "كاميرا Imou 5 ميجا داخلية بعدستين",
    "img": "img2/939afc022b.jpg",
    "price_supplier": 2700.0,
-   "price_site": 2975,
+   "price_site": 2970,
    "in_stock": true,
    "ord": 26
   },
@@ -8885,7 +8885,7 @@
    "ar": "كاميرا Hikvision 2 ميجا داخلية IP",
    "img": "img2/a8f7adb630.jpg",
    "price_supplier": 1550.0,
-   "price_site": 1710,
+   "price_site": 1705,
    "in_stock": true,
    "ord": 28
   },
@@ -8940,7 +8940,7 @@
    "ar": "كاميرا Tapo 3 ميجا",
    "img": "img2/982435cb1b.jpg",
    "price_supplier": 1400.0,
-   "price_site": 1545,
+   "price_site": 1540,
    "in_stock": true,
    "ord": 33
   },
@@ -8984,7 +8984,7 @@
    "ar": "كاميرا Tenda 3 ميجا",
    "img": "img2/9b0bdcd478.jpg",
    "price_supplier": 850.0,
-   "price_site": 940,
+   "price_site": 935,
    "in_stock": true,
    "ord": 37
   },
@@ -9006,7 +9006,7 @@
    "ar": "كاميرا Tenda 2 ميجا خارجية ألوان كاملة",
    "img": "img2/177bd1c3d4.jpg",
    "price_supplier": 1450.0,
-   "price_site": 1600,
+   "price_site": 1595,
    "in_stock": true,
    "ord": 39
   },
@@ -9270,7 +9270,7 @@
    "ar": "جهاز تسجيل DVR Hikvision 2 ميجا 4 قنوات",
    "img": "img2/29a954e22b.jpg",
    "price_supplier": 1850.0,
-   "price_site": 2040,
+   "price_site": 2035,
    "in_stock": true,
    "ord": 63
   },
@@ -9303,7 +9303,7 @@
    "ar": "جهاز تسجيل DVR 5 ميجا 4 قنوات",
    "img": "img2/4d2a716d05.jpg",
    "price_supplier": 3400.0,
-   "price_site": 3745,
+   "price_site": 3740,
    "in_stock": true,
    "ord": 66
   },
@@ -9402,7 +9402,7 @@
    "ar": "هارد 250 جيجا",
    "img": "img2/0f5b66e74b.jpg",
    "price_supplier": 200.0,
-   "price_site": 225,
+   "price_site": 220,
    "in_stock": true,
    "ord": 0
   },
@@ -9468,7 +9468,7 @@
    "ar": "شاشة HP 22 بوصة",
    "img": "img2/f2504fe2c8.jpg",
    "price_supplier": 1400.0,
-   "price_site": 1545,
+   "price_site": 1540,
    "in_stock": true,
    "ord": 5
   },
@@ -9479,7 +9479,7 @@
    "ar": "شاشة Lenovo 22 بوصة",
    "img": "img2/7c35840f32.jpg",
    "price_supplier": 1850.0,
-   "price_site": 2040,
+   "price_site": 2035,
    "in_stock": true,
    "ord": 6
   },
@@ -9523,7 +9523,7 @@
    "ar": "شاشة Gigabyte 24.5 بوصة",
    "img": "img2/6a9e92f61e.jpg",
    "price_supplier": 7000.0,
-   "price_site": 7705,
+   "price_site": 7700,
    "in_stock": true,
    "ord": 10
   },
@@ -9556,7 +9556,7 @@
    "ar": "شاشة DELL 24 بوصة",
    "img": "img2/84746037e3.jpg",
    "price_supplier": 1750.0,
-   "price_site": 1930,
+   "price_site": 1925,
    "in_stock": true,
    "ord": 13
   },
@@ -9567,7 +9567,7 @@
    "ar": "شاشة DELL 24 بوصة",
    "img": "img2/358bc80dd8.jpg",
    "price_supplier": 3100.0,
-   "price_site": 3415,
+   "price_site": 3410,
    "in_stock": true,
    "ord": 14
   },
@@ -9578,7 +9578,7 @@
    "ar": "شاشة DELL 24 بوصة",
    "img": "img2/6d115a5418.jpg",
    "price_supplier": 2800.0,
-   "price_site": 3085,
+   "price_site": 3080,
    "in_stock": true,
    "ord": 15
   },
@@ -9600,7 +9600,7 @@
    "ar": "شاشة HP 24 بوصة",
    "img": "img2/83dd57389d.jpg",
    "price_supplier": 1750.0,
-   "price_site": 1930,
+   "price_site": 1925,
    "in_stock": true,
    "ord": 17
   },
@@ -9633,7 +9633,7 @@
    "ar": "شاشة Lenovo 24 بوصة",
    "img": "img2/c1674b988c.jpg",
    "price_supplier": 1650.0,
-   "price_site": 1820,
+   "price_site": 1815,
    "in_stock": true,
    "ord": 20
   },
@@ -9666,7 +9666,7 @@
    "ar": "شاشة 24 بوصة",
    "img": "img2/8b5946e34a.jpg",
    "price_supplier": 2600.0,
-   "price_site": 2865,
+   "price_site": 2860,
    "in_stock": true,
    "ord": 23
   },
@@ -9688,7 +9688,7 @@
    "ar": "شاشة Viewsonic 24 بوصة",
    "img": "img2/9ce2843c63.jpg",
    "price_supplier": 1650.0,
-   "price_site": 1820,
+   "price_site": 1815,
    "in_stock": true,
    "ord": 25
   },
@@ -9732,7 +9732,7 @@
    "ar": "شاشة DELL 27 بوصة",
    "img": "img2/bc32b66723.jpg",
    "price_supplier": 5250.0,
-   "price_site": 5780,
+   "price_site": 5775,
    "in_stock": true,
    "ord": 29
   },
@@ -9765,7 +9765,7 @@
    "ar": "شاشة Viewsonic 27 بوصة",
    "img": "img2/1302622b5b.jpg",
    "price_supplier": 2900.0,
-   "price_site": 3195,
+   "price_site": 3190,
    "in_stock": true,
    "ord": 32
   },
@@ -9776,7 +9776,7 @@
    "ar": "شاشة Viewsonic 27 بوصة",
    "img": "img2/c438f024b1.jpg",
    "price_supplier": 2700.0,
-   "price_site": 2975,
+   "price_site": 2970,
    "in_stock": true,
    "ord": 33
   },
@@ -9787,7 +9787,7 @@
    "ar": "شاشة HP 32 بوصة",
    "img": "img2/7eb35dbe94.jpg",
    "price_supplier": 6300.0,
-   "price_site": 6935,
+   "price_site": 6930,
    "in_stock": true,
    "ord": 34
   },
@@ -9809,7 +9809,7 @@
    "ar": "علبة",
    "img": "img2/e758d833a2.jpg",
    "price_supplier": 1550.0,
-   "price_site": 1710,
+   "price_site": 1705,
    "in_stock": true,
    "ord": 36
   },
@@ -9919,7 +9919,7 @@
    "ar": "فلاشة Kingmax 8 جيجا",
    "img": "img2/3e49e20642.jpg",
    "price_supplier": 200.0,
-   "price_site": 225,
+   "price_site": 220,
    "in_stock": true,
    "ord": 8
   },
@@ -9952,7 +9952,7 @@
    "ar": "فلاشة Redragon 64 جيجا",
    "img": "img2/339ff262a6.jpg",
    "price_supplier": 400.0,
-   "price_site": 445,
+   "price_site": 440,
    "in_stock": true,
    "ord": 11
   },
@@ -9974,7 +9974,7 @@
    "ar": "هارد 1 تيرا",
    "img": "img2/a1021c74c4.jpg",
    "price_supplier": 2600.0,
-   "price_site": 2865,
+   "price_site": 2860,
    "in_stock": true,
    "ord": 13
   },
@@ -9985,7 +9985,7 @@
    "ar": "هارد 1 تيرا",
    "img": "img2/e4dcb91673.jpg",
    "price_supplier": 2600.0,
-   "price_site": 2865,
+   "price_site": 2860,
    "in_stock": true,
    "ord": 14
   },
@@ -9996,7 +9996,7 @@
    "ar": "هارد 4 تيرا",
    "img": "img2/4f62542c20.jpg",
    "price_supplier": 6000.0,
-   "price_site": 6605,
+   "price_site": 6600,
    "in_stock": true,
    "ord": 15
   },
@@ -10007,7 +10007,7 @@
    "ar": "هارد 2 تيرا",
    "img": "img2/eb1efa93c3.jpg",
    "price_supplier": 3000.0,
-   "price_site": 3305,
+   "price_site": 3300,
    "in_stock": true,
    "ord": 16
   },
@@ -10084,7 +10084,7 @@
    "ar": "هارد 500 جيجا",
    "img": "img2/d24b0bb929.jpg",
    "price_supplier": 900.0,
-   "price_site": 995,
+   "price_site": 990,
    "in_stock": true,
    "ord": 23
   },
@@ -10106,7 +10106,7 @@
    "ar": "هارد Samsung 5 تيرا",
    "img": "img2/9a424cc676.jpg",
    "price_supplier": 3250.0,
-   "price_site": 3580,
+   "price_site": 3575,
    "in_stock": true,
    "ord": 25
   },
@@ -10205,7 +10205,7 @@
    "ar": "هارد 500 جيجا",
    "img": "img2/efd0c9bc21.jpg",
    "price_supplier": 2800.0,
-   "price_site": 3085,
+   "price_site": 3080,
    "in_stock": true,
    "ord": 34
   },
@@ -10216,7 +10216,7 @@
    "ar": "هارد",
    "img": "img2/1a551f85e7.jpg",
    "price_supplier": 1650.0,
-   "price_site": 1820,
+   "price_site": 1815,
    "in_stock": true,
    "ord": 35
   },
@@ -10227,7 +10227,7 @@
    "ar": "ميموري Hikvision 32 جيجا",
    "img": "img2/1d5356445b.jpg",
    "price_supplier": 350.0,
-   "price_site": 390,
+   "price_site": 385,
    "in_stock": true,
    "ord": 36
   },
@@ -10260,7 +10260,7 @@
    "ar": "ميموري Redragon 128 جيجا",
    "img": "img2/f89601fbe9.jpg",
    "price_supplier": 850.0,
-   "price_site": 940,
+   "price_site": 935,
    "in_stock": true,
    "ord": 39
   },
@@ -10282,7 +10282,7 @@
    "ar": "ميموري 32 جيجا",
    "img": "img2/d6e4e9ff78.jpg",
    "price_supplier": 400.0,
-   "price_site": 445,
+   "price_site": 440,
    "in_stock": true,
    "ord": 41
   },
@@ -10326,7 +10326,7 @@
    "ar": "جهاز ألعاب",
    "img": "img2/1c74f16fa6.jpg",
    "price_supplier": 400.0,
-   "price_site": 445,
+   "price_site": 440,
    "in_stock": true,
    "ord": 0
   },
@@ -10381,7 +10381,7 @@
    "ar": "دراع Crash",
    "img": "img2/2e3dac3d27.jpg",
    "price_supplier": 750.0,
-   "price_site": 830,
+   "price_site": 825,
    "in_stock": true,
    "ord": 4
   },
@@ -10392,7 +10392,7 @@
    "ar": "دراع Crash",
    "img": "img2/f964eb2e3a.jpg",
    "price_supplier": 450.0,
-   "price_site": 500,
+   "price_site": 495,
    "in_stock": true,
    "ord": 5
   },
@@ -10590,7 +10590,7 @@
    "ar": "ماوس",
    "img": "img2/e6a25fa3b3.jpg",
    "price_supplier": 100.0,
-   "price_site": 115,
+   "price_site": 110,
    "in_stock": true,
    "ord": 23
   },
@@ -10876,7 +10876,7 @@
    "ar": "ماوس",
    "img": "img2/fa45a7ab68.jpg",
    "price_supplier": 100.0,
-   "price_site": 115,
+   "price_site": 110,
    "in_stock": true,
    "ord": 49
   },
@@ -11063,7 +11063,7 @@
    "ar": "مايك",
    "img": "img2/ea733f5361.jpg",
    "price_supplier": 800.0,
-   "price_site": 885,
+   "price_site": 880,
    "in_stock": true,
    "ord": 14
   },
