@@ -72,7 +72,8 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
  .ppage{padding:20px 0 2px}
  .ppage h1{font-size:26px}
  .ppage .psub{font-size:13.5px;padding:0 4px}
- .pnav{padding:12px 0 4px;gap:8px}
+ .pnav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:12px 0 8px;gap:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .pnav::-webkit-scrollbar{display:none}
  .pnav .chip{font-size:12.5px;padding:8px 12px}
  .psec{padding:18px 0 4px;scroll-margin-top:60px}
  .pcat h2{font-size:17px}
