@@ -106,12 +106,34 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 .ooscard .pimg img{opacity:.45}
 .oos{position:absolute;inset-inline-start:8px;inset-block-start:8px;background:#7a1c2c;color:#fff;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;border:1px solid #b05162}
 .pimg{position:relative}
+/* ===== بحث المنتجات ===== */
+.qbar{padding:14px 0 0}
+.qbox{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid #6a2a3a;border-radius:14px;padding:0 12px;min-height:48px}
+.qbox:focus-within{border-color:var(--rose);box-shadow:0 0 0 3px rgba(217,165,143,.15)}
+.qbox .qic{flex:none;width:20px;height:20px;stroke:var(--mut);fill:none;stroke-width:2;stroke-linecap:round}
+.qbox input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);font:inherit;font-size:16px;padding:12px 0}
+.qbox input::placeholder{color:var(--mut);opacity:.8}
+.qclear{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid #6a2a3a;background:#5a2230;color:var(--rose2);font-size:19px;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center;padding:0}
+.qclear.on{display:flex}
+.qcount{display:none;color:var(--mut);font-size:13px;padding:7px 4px 0}
+.qcount.on{display:block}
+.qcount b{color:var(--rose2)}
+.qempty{display:none;text-align:center;color:var(--mut);padding:30px 10px 6px;font-size:15px}
+.qempty.on{display:block}
+.qempty button{margin-top:14px;background:var(--card);border:1px solid var(--rose);color:var(--rose2);border-radius:999px;padding:10px 22px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+@media(max-width:600px){.qbar{padding:12px 0 0}.qbox{min-height:46px}.qcount{font-size:12.5px;padding-top:7px}}
+@media print{.qbar{display:none!important}.qempty{display:none!important}}
 </style></head><body>
 <header><div class="wrap"><a class="brand" href="./"><img src="2-logo.png" alt="سمارت تك">سمارت تك</a>
 <nav><a href="./#services">خدماتنا</a><a href="products.html" style="color:var(--rose2)">المنتجات</a><a href="./#work">أعمالنا</a><a href="./#contact">تواصل معنا</a></nav></div></header>
 <section class="ppage"><div class="wrap"><h1>المنتجات</h1>
 <p class="psub">1018 منتج في 21 قسم — الأسعار بالجنيه المصري للوحدة</p>
+<div class="qbar" id="qbar">
+<div class="qbox"><svg class="qic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input id="qinput" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="ابحث باسم المنتج أو الموديل" aria-label="ابحث في المنتجات"><button class="qclear" id="qclear" type="button" aria-label="امسح البحث">&times;</button></div>
+<div class="qcount" id="qcount" role="status" aria-live="polite"></div>
+</div>
 <div class="pnav"><a class="chip" href="#c7365">الكاميرات <b>75</b></a><a class="chip" href="#c221">اكسسوار كاميرات <b>80</b></a><a class="chip" href="#c234">شاشات <b>38</b></a><a class="chip" href="#c7411">اجهزه كمبيوتر <b>18</b></a><a class="chip" href="#c225">قطع غيار لابات <b>1</b></a><a class="chip" href="#c5533">لابات <b>16</b></a><a class="chip" href="#c232">اكسسوارات اللاب <b>64</b></a><a class="chip" href="#c245">ماوسات وكيبوردات <b>52</b></a><a class="chip" href="#c249">جيمنج <b>72</b></a><a class="chip" href="#c235">كونفرتات <b>67</b></a><a class="chip" href="#c220">كابلات <b>91</b></a><a class="chip" href="#c5322">وحدات تخزين <b>43</b></a><a class="chip" href="#c5414">ادوات شغل <b>2</b></a><a class="chip" href="#c227">مستلزمات الصيانة <b>90</b></a><a class="chip" href="#c238">اكسسوارات الشبكات <b>35</b></a><a class="chip" href="#c5340">ادوات الكاشير <b>28</b></a><a class="chip" href="#c230">الصبات والمايكات <b>65</b></a><a class="chip" href="#c260">سبيكرات ومايكات <b>27</b></a><a class="chip" href="#c243">الريسيفر <b>33</b></a><a class="chip" href="#c5341">اخرى <b>1</b></a><a class="chip" href="#c247">اكسسوارات الموبايل <b>120</b></a></div></div></section>
+<div class="qempty" id="qempty"><p>مفيش نتائج للبحث ده.</p><button type="button" id="qreset">امسح البحث</button></div>
 <section class="psec" id="c7365"><div class="wrap">
 <div class="pcat"><h2>الكاميرات</h2><span class="line"></span><span class="cnt">75 منتج</span></div>
 <div class="pgrid"><article class="pcard"><div class="pimg"><img src="img2/0bd72ee61b.jpg" loading="lazy" alt="كاميرا Hikvision 2 ميجا خارجية IP"></div>
@@ -2174,4 +2196,86 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <div class="btns"><a class="btn wa" href="https://wa.me/201114482177">واتساب</a><a class="btn main" href="tel:+201000268312">اتصل بنا</a></div></div></section>
 <footer>© سمارت تك الإسماعيلية</footer>
 <div class="float"><a class="w" href="https://wa.me/201114482177">واتساب</a><a class="c" href="tel:+201000268312">اتصل</a></div>
+<script>
+(function(){
+ var inp=document.getElementById('qinput'),clr=document.getElementById('qclear'),cnt=document.getElementById('qcount'),emp=document.getElementById('qempty');
+ if(!inp||!clr||!cnt||!emp)return;
+ var AR_DIAC=/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]/g;
+ function norm(s){
+  s=(s||'').toLowerCase().replace(AR_DIAC,'').replace(/\u0640/g,'');
+  s=s.replace(/[\u0622\u0623\u0625\u0671]/g,'\u0627').replace(/[\u0649\u0626]/g,'\u064A').replace(/\u0624/g,'\u0648').replace(/\u0629/g,'\u0647').replace(/\u06A9/g,'\u0643').replace(/\u06CC/g,'\u064A');
+  s=s.replace(/[\u0660-\u0669]/g,function(d){return String(d.charCodeAt(0)-1632)}).replace(/[\u06F0-\u06F9]/g,function(d){return String(d.charCodeAt(0)-1776)});
+  s=s.replace(/[^0-9a-z\u0621-\u064A]+/g,' ');
+  return s.replace(/^\s+|\s+$/g,'');
+ }
+ function variants(t){
+  var v=[t],i,x,more=[];
+  if(t.length>3&&t.indexOf('\u0627\u0644')===0)v.push(t.slice(2));
+  for(i=0;i<v.length;i++){x=v[i];
+   if(x.length>4&&x.slice(-2)==='\u0627\u062A')more.push(x.slice(0,-2));
+   if(x.length>4&&(x.slice(-2)==='\u064A\u0646'||x.slice(-2)==='\u0648\u0646'))more.push(x.slice(0,-2));
+  }
+  return v.concat(more);
+ }
+ function hits(c,vs){
+  for(var j=0;j<vs.length;j++){
+   var v=vs[j];
+   if(c.hay.indexOf(v)>=0)return true;
+   if(v.length>=3){
+    for(var k=0;k<c.words.length;k++){var w=c.words[k];if(w.length>=3&&v.indexOf(w)===0)return true}
+   }
+  }
+  return false;
+ }
+ var items=[];
+ [].slice.call(document.querySelectorAll('section.psec')).forEach(function(sec){
+  var cards=[].slice.call(sec.querySelectorAll('article.pcard')).map(function(c){
+   var h=c.querySelector('h3'),m=c.querySelector('.pmodel'),hay=norm((h?h.textContent:'')+' '+(m?m.textContent:''));
+   return {el:c,hay:hay,words:hay.split(' ')};
+  });
+  var cn=sec.querySelector('.pcat .cnt'),chip=null,chipB=null,chipOrig='';
+  var id=sec.id;
+  if(id){[].slice.call(document.querySelectorAll('.pnav .chip')).forEach(function(ch){if((ch.getAttribute('href')||'')==='#'+id){chip=ch;chipB=ch.querySelector('b');chipOrig=chipB?chipB.textContent:''}})}
+  items.push({sec:sec,cards:cards,cnt:cn,cntOrig:cn?cn.textContent:'',chip:chip,chipB:chipB,chipOrig:chipOrig});
+ });
+ var tmr=null;
+ function run(){
+  var raw=inp.value,q=norm(raw);
+  clr.className=raw.replace(/\s+/g,'')?'qclear on':'qclear';
+  if(!q){reset();return}
+  var toks=q.split(' ').filter(Boolean).map(variants),total=0;
+  items.forEach(function(it){
+   var n=0;
+   it.cards.forEach(function(c){
+    var ok=true;
+    for(var i=0;i<toks.length;i++){if(!hits(c,toks[i])){ok=false;break}}
+    c.el.style.display=ok?'':'none';
+    if(ok)n++;
+   });
+   total+=n;
+   it.sec.style.display=n?'':'none';
+   if(it.cnt)it.cnt.textContent=n+' منتج';
+   if(it.chip){it.chip.style.display=n?'':'none';if(it.chipB)it.chipB.textContent=n}
+  });
+  cnt.className='qcount on';
+  cnt.innerHTML='النتائج: <b>'+total+'</b>';
+  emp.className='qempty'+(total?'':' on');
+ }
+ function reset(){
+  items.forEach(function(it){
+   it.cards.forEach(function(c){c.el.style.display=''});
+   it.sec.style.display='';
+   if(it.cnt)it.cnt.textContent=it.cntOrig;
+   if(it.chip){it.chip.style.display='';if(it.chipB)it.chipB.textContent=it.chipOrig}
+  });
+  cnt.className='qcount';
+  cnt.innerHTML='';
+  emp.className='qempty';
+ }
+ inp.addEventListener('input',function(){if(tmr)clearTimeout(tmr);tmr=setTimeout(run,80)});
+ inp.addEventListener('keydown',function(e){if(e.key==='Enter'||e.keyCode===13){e.preventDefault();if(tmr)clearTimeout(tmr);run();inp.blur()}});
+ clr.addEventListener('click',function(){inp.value='';run();inp.focus()});
+ document.getElementById('qreset').addEventListener('click',function(){inp.value='';run();inp.focus()});
+})();
+</script>
 </body></html>
