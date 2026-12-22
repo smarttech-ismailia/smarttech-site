@@ -55,6 +55,28 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 .float .w{background:#25d366}.float .c{background:var(--rose);}
 @media(max-width:600px){body{overflow-x:hidden}header .wrap{height:auto;min-height:54px;gap:6px;padding:4px 16px}.brand{font-size:12.5px;letter-spacing:.3px}.brand img{height:30px}nav{display:flex;gap:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none;margin-inline-start:auto}nav::-webkit-scrollbar{display:none}nav a{margin:0;font-size:13.5px;padding:12px 7px;color:var(--rose2)}.hero{padding:28px 0 32px}.hero img.logo{max-width:140px;width:36%;margin-bottom:10px}.hero h1{font-size:clamp(21px,6.6vw,28px);line-height:1.45}.hero p{font-size:15.5px;margin:10px auto 20px}.btns{gap:10px}.btn{padding:12px 18px;font-size:15px}section{padding:38px 0;scroll-margin-top:60px}h2{font-size:24px}.float{bottom:10px;inset-inline-start:10px;gap:8px}.float a{padding:8px 14px;font-size:13px}footer{font-size:13px;padding:18px 0 84px}}}
 </style>
+<style>
+/* ===== كارت كاميرات المراقبة + زر تثبيت التطبيق ===== */
+.card.cam .camtop{background:#fff;border-radius:12px;height:122px;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:12px}
+.card.cam .camtop img{max-height:106px;max-width:90%;object-fit:contain;display:block}
+.card.cam .brs{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:12px}
+.card.cam .brs span{background:#fff;border-radius:8px;height:33px;display:flex;align-items:center;justify-content:center;padding:0 9px}
+.card.cam .brs img{max-height:17px;max-width:100%;display:block}
+.card.cam .brs img.b-hik{max-height:15px}
+.card.cam .brs img.b-unv{max-height:25px}
+.card.cam .brs img.b-imou{max-height:13px}
+.card.cam .brs img.b-ten{max-height:14px}
+.instwrap{text-align:center;margin-top:18px}
+.grid>.card{display:flex;flex-direction:column;justify-content:center}
+.instbtn{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.05);border:1px solid rgba(240,201,184,.45);color:var(--rose2);border-radius:999px;padding:9px 16px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;line-height:1}
+.instbtn:hover{background:rgba(255,255,255,.1)}
+.instbtn svg{width:16px;height:16px;flex:none}
+.insthint{display:none;max-width:320px;margin:10px auto 0;background:var(--card);border:1px solid #6a2a3a;border-radius:12px;padding:11px 14px;color:var(--mut);font-size:13.5px;line-height:1.75;text-align:start}
+.insthint.on{display:block}
+.insthint b{color:var(--rose2)}
+.insthint .ic{display:inline-block;vertical-align:-2px;width:15px;height:15px}
+@media(max-width:600px){.card.cam .camtop{height:112px}.card.cam .camtop img{max-height:96px}.card.cam .brs span{height:31px}.card.cam .brs img{max-height:16px}.instwrap{margin-top:14px}}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -70,12 +92,14 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 <a class="btn main" href="products.html">شوف المنتجات والأسعار</a>
 <a class="btn wa" href="https://wa.me/201114482177">واتساب</a>
 <a class="btn" href="tel:+201000268312">اتصل الآن</a>
-</div></div></div>
+</div>
+<div class="instwrap" id="instwrap" hidden><button class="instbtn" id="instbtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="m7.5 10 4.5 4.5L16.5 10"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>ثبت التطبيق</span></button><div class="insthint" id="insthint"><div id="h-ios" hidden>على الآيفون: اضغط زر المشاركة <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m8 7 4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg> تحت، وبعدين <b>إضافة إلى الشاشة الرئيسية</b>.</div><div id="h-other" hidden>من قائمة المتصفح <b>⋮</b> اختار <b>تثبيت التطبيق</b> أو <b>إضافة إلى الشاشة الرئيسية</b>.</div></div></div>
+</div></div>
 
 <section id="services"><div class="wrap">
 <h2>خدماتنا</h2><p class="sub">كل اللي محتاجه لتأمين وتجهيز مكانك</p>
 <div class="grid">
-<div class="card"><div class="ic">📹</div><h3>كاميرات المراقبة</h3></div>
+<div class="card cam"><div class="camtop"><img src="./cam-service.jpg" alt="كاميرا مراقبة" loading="lazy"></div><h3>كاميرات المراقبة</h3><div class="brs"><span><img class="b-hik" src="./brands/hikvision.svg" alt="Hikvision"></span><span><img class="b-unv" src="./brands/uniview.png" alt="Uniview"></span><span><img class="b-imou" src="./brands/imou.png" alt="Imou"></span><span><img class="b-ten" src="./brands/tenda.svg" alt="Tenda"></span></div></div>
 <div class="card"><div class="ic">🛡️</div><h3>الأنظمة الأمنية</h3></div>
 <div class="card"><div class="ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#d9a58f" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg></div><h3>الشبكات</h3></div>
 <div class="card"><div class="ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="#d9a58f"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"/></svg></div><h3>إنذار الحريق</h3></div>
@@ -101,4 +125,30 @@ footer{padding:24px 0;text-align:center;color:var(--mut);font-size:14px;border-t
 
 <footer>© سمارت تك الإسماعيلية</footer>
 <div class="float"><a class="w" href="https://wa.me/201114482177">واتساب</a><a class="c" href="tel:+201000268312">اتصل</a></div>
+
+<script>
+(function(){
+  var wrap=document.getElementById('instwrap'),btn=document.getElementById('instbtn'),
+      hint=document.getElementById('insthint'),hIos=document.getElementById('h-ios'),
+      hOther=document.getElementById('h-other'),deferred=null,
+      standalone=(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||window.navigator.standalone===true;
+  if(standalone||!btn){return;}
+  var ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  function hide(){wrap.hidden=true;hint.classList.remove('on');}
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;wrap.hidden=false;});
+  window.addEventListener('appinstalled',hide);
+  if(navigator.getInstalledRelatedApps){navigator.getInstalledRelatedApps().then(function(a){if(a&&a.length){hide();}}).catch(function(){});}
+  wrap.hidden=false;
+  btn.addEventListener('click',function(){
+    if(deferred){
+      var d=deferred;deferred=null;
+      d.prompt();
+      if(d.userChoice&&d.userChoice.then){d.userChoice.then(function(r){if(r&&r.outcome==='accepted'){hide();}else{hint.classList.remove('on');}}).catch(function(){});}
+      return;
+    }
+    hIos.hidden=!ios;hOther.hidden=ios;
+    hint.classList.toggle('on');
+  });
+})();
+</script>
 </body></html>
